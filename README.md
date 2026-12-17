@@ -1,17 +1,17 @@
 # SPEACE-WSNE · Neuroplasticità e apprendimento continuo
 
-Ventuno esperimenti su rappresentazione dei pesi, plasticità, memoria e costo dell’apprendimento. I primi studi verificano Theta-200M. Le fasi successive studiano reti sintetiche controllate. Le ultime misure riguardano il modello modulare FG sulla RTX 3060 Laptop.
+Ventidue esperimenti su rappresentazione dei pesi, plasticità, memoria e costo dell’apprendimento. I primi studi verificano Theta-200M. Le fasi successive studiano reti sintetiche controllate. Le ultime misure riguardano il modello modulare FG sulla RTX 3060 Laptop.
 
-**[Risultati WSNE-21](SPEACE-WSNE-21/README.md)** · [Metodo](SPEACE-WSNE-21/metodo.md) · [Dati dei 1.850 cicli di WSNE-21](SPEACE-WSNE-21/cicli.csv)
+**[Risultati WSNE-22](SPEACE-WSNE-22/README.md)** · [Metodo](SPEACE-WSNE-22/metodo.md) · [Dati dei 2.220 cicli di WSNE-22](SPEACE-WSNE-22/cicli.csv)
 
-![Consumo GPU cumulativo](SPEACE-WSNE-21/costi.svg)
+![Conservazione ed energia GPU](SPEACE-WSNE-22/costi.svg)
 
 ## Come usare l’archivio
 
-Ogni cartella contiene il rapporto, il codice e i dati prodotti nella fase. Mantenere le directory allo stesso livello per risolvere le dipendenze tra esperimenti. Per ricalcolare i risultati di WSNE-21 dai registri salvati bastano Python 3.12 e NumPy 2.5.5.
+Ogni cartella contiene il rapporto, il codice e i dati prodotti nella fase. Mantenere le directory allo stesso livello per risolvere le dipendenze tra esperimenti. Per ricalcolare i risultati di WSNE-22 dai registri salvati bastano Python 3.12 e NumPy 2.5.5.
 
 ~~~shell
-python SPEACE-WSNE-21/replica.py
+python SPEACE-WSNE-22/replica.py
 ~~~
 
 Per ripetere le prove su GPU seguire le istruzioni della fase. Il [download del checkpoint](SPEACE-WSNE-01/download.ps1) e le [versioni dell’ambiente](SPEACE-WSNE-01/requirements.txt) sono documentati. Pesi di terzi, ambiente virtuale e modulo esterno CPM01 restano separati.
@@ -39,3 +39,4 @@ Per ripetere le prove su GPU seguire le istruzioni della fase. Il [download del 
 - [SPEACE-WSNE-19 · Metacognizione predittiva e autoregolazione dello sforzo](SPEACE-WSNE-19/README.md)
 - [SPEACE-WSNE-20 · Metacognizione adattiva ed economia energetica globale](SPEACE-WSNE-20/README.md)
 - [SPEACE-WSNE-21 · Omeostasi energetica adattiva e conservazione selettiva](SPEACE-WSNE-21/README.md)
+- [SPEACE-WSNE-22 · Consolidamento preventivo e anticipazione dell’oblio](SPEACE-WSNE-22/README.md)
