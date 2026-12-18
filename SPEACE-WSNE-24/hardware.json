@@ -1,0 +1,13 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "cpm_sha256": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "protocol": "793731fe8b52a334ce0e5b22b175f015eda06dae",
+  "session_start_blocks": [
+    1,
+    13
+  ],
+  "interrupted_block": 13,
+  "excluded_incomplete_block_runs": 1
+}

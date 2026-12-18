@@ -30,7 +30,7 @@ def recovery(bank,k,batch,idx,checks,mode,test=None):
 
 
 class Effort(Adaptive):
-    def train_budget(self,k,batch,idx,mode,checks,support_mse):
+    def train_budget(self,k,batch,idx,mode,checks,support_mse,*,replay_steps=None):
         row = self.begin(k,batch)
         net = self.net
         params = list(net.parameters())
@@ -56,7 +56,7 @@ class Effort(Adaptive):
                 z = errors(net,checks[h])
                 avg,se = float(z.mean()),float(z.std())/8
                 row["checks"].append([avg,se])
-                if avg+2*se<=.01:
+                if (avg+2*se<=.01 if replay_steps is None else 8*h==replay_steps):
                     break
             used += 8
             current = batch[idx[h*8:h*8+8]]

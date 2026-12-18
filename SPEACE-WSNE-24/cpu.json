@@ -1,0 +1,52 @@
+{
+  "cpu": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "threads": 1,
+  "torch": "2.9.1+cu128",
+  "runs": [
+    {
+      "group": "HIST",
+      "seed": 2701,
+      "flow": "STR",
+      "seconds": 3.904581300000018,
+      "gpu_seconds": 5.649951300000112,
+      "steps": 2184,
+      "control_changes": 8
+    },
+    {
+      "group": "META",
+      "seed": 2701,
+      "flow": "STR",
+      "seconds": 3.7619812000000366,
+      "gpu_seconds": 5.972762899999907,
+      "steps": 2208,
+      "control_changes": 3
+    },
+    {
+      "group": "SEL",
+      "seed": 2701,
+      "flow": "STR",
+      "seconds": 3.567679300000009,
+      "gpu_seconds": 5.4898456999999325,
+      "steps": 2184,
+      "control_changes": 3
+    },
+    {
+      "group": "DELAY",
+      "seed": 2701,
+      "flow": "STR",
+      "seconds": 3.6069609999999557,
+      "gpu_seconds": 5.54047340000011,
+      "steps": 2184,
+      "control_changes": 5
+    },
+    {
+      "group": "STEP",
+      "seed": 2701,
+      "flow": "STR",
+      "seconds": 3.523736099999951,
+      "gpu_seconds": 5.507128399999829,
+      "steps": 2184,
+      "control_changes": 3
+    }
+  ]
+}

@@ -43,7 +43,7 @@ nuovo file JSON. Il programma termina con errore se CUDA non è disponibile.
 ## Protocollo tecnico
 
 - Rete PyTorch 2-16-16-1 con tanh, uscita lineare, pesi Xavier uniformi e bias
-  nulli come nella [Fase A](../fase_a_math_lab/math_lab_fase_a.html). Seme 42.
+  nulli come nella [Fase A](https://github.com/rigeneproject/symbolic_math_lab/blob/34d911b0c5c48b275b3ad95befffdac1e64da740/fase_a_math_lab/math_lab_fase_a.html). Seme 42.
 - Un solo lotto fisso di 128 coppie uniformi in [0,1]². Il bersaglio è il prodotto.
   Nessuna stima di generalizzazione è possibile su questo lotto.
 - Theta congelato. Adam agisce solo su z per 100 passi con tasso 0,01.

@@ -71,7 +71,7 @@ pesi della rete e la memoria rimane disponibile salvo l’esclusione prevista.
 L’omeostasi riguarda la frequenza degli impulsi. Ogni impulso alza la soglia
 di 0,03 e ogni finestra senza impulso la abbassa di 0,01, entro limiti
 prefissati. Un segnale persistente deve comunque superare la soglia.
-Come nella [Fase D](../fase_d_regolazione/SPEC_REGOLAZIONE_D.md), un contatore
+Come nella [Fase D](https://github.com/rigeneproject/symbolic_math_lab/blob/34d911b0c5c48b275b3ad95befffdac1e64da740/fase_d_regolazione/SPEC_REGOLAZIONE_D.md), un contatore
 impedisce impulsi durante il periodo refrattario. Qui il calendario controlla
 il regolatore dei ricordi. Il riferimento del 25% è irraggiungibile per E5,
 che può attivarsi al più una volta ogni sei finestre. La differenza fra
