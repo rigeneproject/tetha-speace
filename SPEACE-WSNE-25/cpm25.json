@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "STEP": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7996926577461217,
+          "expected_s": 6.188036205000003,
+          "quality": 1.0,
+          "estimated_j": 132.6376
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE25-STEP",
+      "mode": "adaptive"
+    },
+    "HIST": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7987827048952745,
+          "expected_s": 6.285360665000075,
+          "quality": 1.0,
+          "estimated_j": 127.1787
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE25-HIST",
+      "mode": "adaptive"
+    },
+    "META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7986151721154784,
+          "expected_s": 6.244677369999954,
+          "quality": 1.0,
+          "estimated_j": 132.0349
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE25-META",
+      "mode": "adaptive"
+    },
+    "CF": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7869825169407336,
+          "expected_s": 6.701926749999984,
+          "quality": 1.0,
+          "estimated_j": 141.8361
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE25-CF",
+      "mode": "adaptive"
+    },
+    "PERSIST": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7859569197662016,
+          "expected_s": 6.7285700099999985,
+          "quality": 1.0,
+          "estimated_j": 144.14610000000002
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE25-PERSIST",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "STEP"
+}

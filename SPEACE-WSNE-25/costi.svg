@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="846" viewBox="0 0 1120 846">
+  <title>Conservazione, costo delle biforcazioni e trasferimento per coppia</title>
+  <rect width="1120" height="846" fill="#f7fafc" />
+  <text x="44" y="55" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" text-anchor="start">Quanto aiuta l’esperienza precedente?</text>
+  <text x="44" y="91" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" text-anchor="start">Medie sulle 10 sequenze di destinazione per strategia. Un errore minore indica migliore conservazione.</text>
+  <text x="44" y="146" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">Strategia</text>
+  <text x="191" y="146" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">MSE al rientro¹</text>
+  <text x="389" y="146" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">Passi Adam</text>
+  <text x="802" y="146" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">Totale</text>
+  <text x="932" y="146" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">J GPU lordi</text>
+  <text x="44" y="192" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">STEP</text>
+  <text x="305" y="192" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,012654</text>
+  <line x1="389" y1="187" x2="722.1805825242718" y2="187" stroke="#426785" stroke-width="16" />
+  <line x1="722.1805825242718" y1="187" x2="722.1805825242718" y2="187" stroke="#ad491b" stroke-width="16" />
+  <text x="859" y="192" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">2275,2</text>
+  <text x="1029" y="192" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">135,59</text>
+  <line x1="44" y1="208" x2="1065" y2="208" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="236" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">HIST</text>
+  <text x="305" y="236" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,012645</text>
+  <line x1="389" y1="231" x2="730.7326860841424" y2="231" stroke="#426785" stroke-width="16" />
+  <line x1="730.7326860841424" y1="231" x2="730.7326860841424" y2="231" stroke="#ad491b" stroke-width="16" />
+  <text x="859" y="236" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">2333,6</text>
+  <text x="1029" y="236" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">133,50</text>
+  <line x1="44" y1="252" x2="1065" y2="252" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="280" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">META</text>
+  <text x="305" y="280" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,012736</text>
+  <line x1="389" y1="275" x2="721.1262135922331" y2="275" stroke="#426785" stroke-width="16" />
+  <line x1="721.1262135922331" y1="275" x2="721.1262135922331" y2="275" stroke="#ad491b" stroke-width="16" />
+  <text x="859" y="280" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">2268,0</text>
+  <text x="1029" y="280" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">139,64</text>
+  <line x1="44" y1="296" x2="1065" y2="296" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="324" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">CF</text>
+  <text x="305" y="324" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,012709</text>
+  <line x1="389" y1="319" x2="717.9631067961166" y2="319" stroke="#426785" stroke-width="16" />
+  <line x1="717.9631067961166" y1="319" x2="751.0" y2="319" stroke="#ad491b" stroke-width="16" />
+  <text x="859" y="324" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">2472,0</text>
+  <text x="1029" y="324" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">141,32</text>
+  <line x1="44" y1="340" x2="1065" y2="340" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="368" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">PERSIST</text>
+  <text x="305" y="368" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,012793</text>
+  <line x1="389" y1="363" x2="720.8919093851133" y2="363" stroke="#426785" stroke-width="16" />
+  <line x1="720.8919093851133" y1="363" x2="749.0084142394822" y2="363" stroke="#ad491b" stroke-width="16" />
+  <text x="859" y="368" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">2458,4</text>
+  <text x="1029" y="368" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="500" text-anchor="end">148,29</text>
+  <line x1="44" y1="384" x2="1065" y2="384" stroke="#cfdae2" stroke-width="1" />
+  <line x1="389" y1="410" x2="414" y2="410" stroke="#426785" stroke-width="11" />
+  <text x="423" y="416" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start">Rete attiva</text>
+  <line x1="568" y1="410" x2="593" y2="410" stroke="#ad491b" stroke-width="11" />
+  <text x="602" y="416" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start">Ramo scartato</text>
+  <text x="44" y="469" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="23" font-weight="700" text-anchor="start">Differenza di MSE per coppia</text>
+  <text x="44" y="501" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start">PERSIST meno CF   /   × 1.000</text>
+  <text x="44" y="554" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="start">PERSIST ha</text>
+  <text x="44" y="577" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="start">più errore</text>
+  <text x="44" y="678" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="start">PERSIST ha</text>
+  <text x="44" y="701" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="start">meno errore</text>
+  <line x1="194" y1="625" x2="1065" y2="625" stroke="#0e2d45" stroke-width="1.5" />
+  <line x1="239" y1="625" x2="239" y2="626.0618547231296" stroke="#006c66" stroke-width="32" />
+  <text x="239" y="645.0618547231296" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">-0,019</text>
+  <text x="239" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">1</text>
+  <line x1="325" y1="625" x2="325" y2="655.6489850569535" stroke="#006c66" stroke-width="32" />
+  <text x="325" y="674.6489850569535" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">-0,536</text>
+  <text x="325" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">2</text>
+  <line x1="411" y1="625" x2="411" y2="620.1922021870355" stroke="#ad491b" stroke-width="32" />
+  <text x="411" y="611.1922021870355" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">0,084</text>
+  <text x="411" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">3</text>
+  <line x1="497" y1="625" x2="497" y2="615.2782519287902" stroke="#ad491b" stroke-width="32" />
+  <text x="497" y="606.2782519287902" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">0,170</text>
+  <text x="497" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">4</text>
+  <line x1="583" y1="625" x2="583" y2="545.0" stroke="#ad491b" stroke-width="32" />
+  <text x="583" y="536.0" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">1,400</text>
+  <text x="583" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">5</text>
+  <line x1="669" y1="625" x2="669" y2="618.0577659646736" stroke="#ad491b" stroke-width="32" />
+  <text x="669" y="609.0577659646736" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">0,121</text>
+  <text x="669" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">6</text>
+  <line x1="755" y1="625" x2="755" y2="634.0710069532967" stroke="#006c66" stroke-width="32" />
+  <text x="755" y="653.0710069532967" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">-0,159</text>
+  <text x="755" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">7</text>
+  <line x1="841" y1="625" x2="841" y2="634.3826272182826" stroke="#006c66" stroke-width="32" />
+  <text x="841" y="653.3826272182826" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">-0,164</text>
+  <text x="841" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">8</text>
+  <line x1="927" y1="625" x2="927" y2="625.0" stroke="#465e72" stroke-width="32" />
+  <text x="927" y="616.0" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">0,000</text>
+  <text x="927" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">9</text>
+  <line x1="1013" y1="625" x2="1013" y2="628.1493817488835" stroke="#006c66" stroke-width="32" />
+  <text x="1013" y="647.1493817488835" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" text-anchor="middle">-0,055</text>
+  <text x="1013" y="753" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">10</text>
+  <text x="44" y="753" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start">Coppia</text>
+  <text x="44" y="796" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start">¹ Errore alla fine del terzo ciclo di assenza, prima di ogni aggiornamento nel ciclo di rientro.</text>
+  <text x="44" y="821" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start">Coppie dispari da STR a IID, pari da IID a STR. I joule riguardano la scheda intera durante i 37 cicli.</text>
+</svg>
