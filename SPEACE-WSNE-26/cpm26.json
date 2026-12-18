@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "STEP": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8026787759189927,
+          "expected_s": 6.064775934999989,
+          "quality": 1.0,
+          "estimated_j": 131.00754999999998
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE26-STEP",
+      "mode": "adaptive"
+    },
+    "HIST": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7985707782864984,
+          "expected_s": 6.231258169999956,
+          "quality": 1.0,
+          "estimated_j": 133.58565000000002
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE26-HIST",
+      "mode": "adaptive"
+    },
+    "CF": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.787317191551746,
+          "expected_s": 6.703300989999934,
+          "quality": 1.0,
+          "estimated_j": 140.07825
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE26-CF",
+      "mode": "adaptive"
+    },
+    "UNC": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7982549969087128,
+          "expected_s": 6.267681830000038,
+          "quality": 1.0,
+          "estimated_j": 131.42940000000002
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE26-UNC",
+      "mode": "adaptive"
+    },
+    "VOI": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.795096275313826,
+          "expected_s": 6.389813760000061,
+          "quality": 1.0,
+          "estimated_j": 134.1466
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE26-VOI",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "STEP"
+}
