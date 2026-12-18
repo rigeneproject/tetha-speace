@@ -22,10 +22,11 @@ jobs:
       - run: python SPEACE-WSNE-24/test_feedback.py
       - run: python SPEACE-WSNE-25/test_credito.py
       - run: python SPEACE-WSNE-26/test_selezione.py
-      - name: Ricostruzione delle fasi 20-26
+      - run: python SPEACE-WSNE-27/test_omeostasi.py
+      - name: Ricostruzione delle fasi 20-27
         shell: pwsh
         run: |
-          foreach ($n in 20..26) {
+          foreach ($n in 20..27) {
             python "SPEACE-WSNE-$n/replica.py"
             if ($LASTEXITCODE) { exit 1 }
           }

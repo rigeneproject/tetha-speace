@@ -2,22 +2,22 @@
 
 Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. Nelle ultime prove la rete modulare FG apprende con risorse limitate su una RTX 3060 Laptop da 6 GiB.
 
-**[Fase 26 · Quando conviene simulare l’alternativa?](SPEACE-WSNE-26/README.md)**
+**[Fase 27 · Omeostasi metacognitiva e redistribuzione delle risorse](SPEACE-WSNE-27/README.md)**
 
-VOI supera i criteri preregistrati rispetto a CF. Nelle 100 sequenze il confronto mostra il 61,34% di passi in meno sui rami scartati e l’1,90% in meno sul totale. Il risparmio energetico resta incerto.
+HOME-VOI riduce del 4,43% i passi complessivi rispetto a VOI, ma supera il margine di errore globale. Nei cinque cicli finali la MSE è più del doppio. Il manuale descrive la procedura e le formule e segue un esempio dai registri.
 
-[Protocollo pubblico prima della raccolta](https://github.com/rigeneproject/tetha-speace/commit/3d20d6e673ea1a54ef068d3e668929977463e935) · [Metodo](SPEACE-WSNE-26/metodo.md) · [Decisioni](SPEACE-WSNE-26/rami.csv) · [Revisione della fase 22](SPEACE-WSNE-24/revisione.md)
+[Manuale Word](SPEACE-WSNE-27/Manuale-WSNE-27.docx) · [Procedura e formule](SPEACE-WSNE-27/metodo.md) · [Protocollo pubblico prima della raccolta](https://github.com/rigeneproject/tetha-speace/commit/32a543126441648f9edd85ccaa47ddefc227a4b9) · [Bilancio per ciclo](SPEACE-WSNE-27/bilancio.csv)
 
-![Costo delle alternative e copertura a parità di contesto in WSNE-26](SPEACE-WSNE-26/costi.svg)
+![Lavoro di deliberazione ed errore nei cinque cicli finali](SPEACE-WSNE-27/costi.svg)
 
 ## Riprodurre i risultati
 
-Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–26 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
+Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–27 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
 
 ~~~shell
 python -m pip install numpy==2.5.5
-python SPEACE-WSNE-26/test_selezione.py
-python SPEACE-WSNE-26/replica.py
+python SPEACE-WSNE-27/test_omeostasi.py
+python SPEACE-WSNE-27/replica.py
 ~~~
 
 Una nuova raccolta richiede anche PyTorch, CUDA e NVML. I pesi di terzi e il modulo CPM01 restano esterni. Consultare il [download di Theta](SPEACE-WSNE-01/download.ps1), le [versioni](SPEACE-WSNE-01/requirements.txt) e le istruzioni della singola fase.
@@ -54,8 +54,11 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 | [24](SPEACE-WSNE-24/README.md) | Si impara dal feedback differito? | META contro STEP su dieci semi | Criterio mancato, 5 vittorie su 10 |
 | [25](SPEACE-WSNE-25/README.md) | Conviene trasferire il credito locale? | PERSIST contro CF in dieci destinazioni | Criterio mancato, 5 vittorie su 10 |
 | [26](SPEACE-WSNE-26/README.md) | Quando simulare l’alternativa? | Costo dei rami e precisione di VOI rispetto a CF | Criterio superato, meno passi scartati in 10 semi su 10 |
+| [27](SPEACE-WSNE-27/README.md) | Come distribuire un budget limitato? | HOME-VOI contro VOI su lavoro e precisione | Criterio mancato per la MSE globale |
 
 ## Glossario
+
+- **CAP** limita i passi Adam complessivi. **HOME-VOI** aggiorna il costo stimato di simulazione e può riassegnare finestre da otto passi.
 
 - **UNC** seleziona per incertezza della stima. **VOI** confronta il valore atteso dell’informazione con il costo stimato di ottenerla.
 
@@ -69,4 +72,4 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 
 ## English summary
 
-This repository tracks 26 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 26 compares five consolidation policies over 100 GPU runs. Two selective strategies use uncertainty or expected information value to decide when to simulate an alternative. GPU energy includes background activity. The results do not establish transfer to large models.
+This repository tracks 27 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 27 compares five policies across 100 GPU runs, measuring how a fixed optimization budget and adaptive reallocation affect retention and late performance. GPU energy includes background activity. The results do not establish transfer to large models.

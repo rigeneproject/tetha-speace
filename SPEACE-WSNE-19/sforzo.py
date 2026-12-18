@@ -30,7 +30,7 @@ def recovery(bank,k,batch,idx,checks,mode,test=None):
 
 
 class Effort(Adaptive):
-    def train_budget(self,k,batch,idx,mode,checks,support_mse,*,replay_steps=None):
+    def train_budget(self,k,batch,idx,mode,checks,support_mse,*,replay_steps=None,max_steps=24,redirect=False):
         row = self.begin(k,batch)
         net = self.net
         params = list(net.parameters())
@@ -49,7 +49,10 @@ class Effort(Adaptive):
         sizes = [p.numel() for p in params]
         used = 0
         row["checks"] = []
+        extra = 0
         for h in range(3):
+            if used>=max_steps or extra:
+                break
             if mode=="SIMPLE" and h==0 and support_mse<=.05:
                 break
             if mode=="AUTO":
@@ -57,7 +60,9 @@ class Effort(Adaptive):
                 avg,se = float(z.mean()),float(z.std())/8
                 row["checks"].append([avg,se])
                 if (avg+2*se<=.01 if replay_steps is None else 8*h==replay_steps):
-                    break
+                    if not redirect:
+                        break
+                    extra = 8
             used += 8
             current = batch[idx[h*8:h*8+8]]
             if others:
@@ -118,5 +123,7 @@ class Effort(Adaptive):
         row.update(train_after=mse,save=save,maps=sorted(self.maps),
                    mass={a:float(v[0].mean()) for a,v in self.maps.items()})
         row.setdefault('train8',mse)
+        if redirect or max_steps<24:
+            row["reassigned"] = extra
         row['steps'] = used
         return row

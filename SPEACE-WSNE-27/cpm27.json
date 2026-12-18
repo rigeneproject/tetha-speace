@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "STEP": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7922975506918254,
+          "expected_s": 6.414437340000086,
+          "quality": 1.0,
+          "estimated_j": 145.0125
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE27-STEP",
+      "mode": "adaptive"
+    },
+    "UNC": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7917753153565755,
+          "expected_s": 6.467965865000042,
+          "quality": 1.0,
+          "estimated_j": 142.15709999999999
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE27-UNC",
+      "mode": "adaptive"
+    },
+    "VOI": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7892388733917207,
+          "expected_s": 6.580025089999981,
+          "quality": 1.0,
+          "estimated_j": 143.12805
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE27-VOI",
+      "mode": "adaptive"
+    },
+    "CAP": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.780292942705325,
+          "expected_s": 6.391359494999915,
+          "quality": 0.9833333333333332,
+          "estimated_j": 141.49544999999998
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE27-CAP",
+      "mode": "adaptive"
+    },
+    "HOME-VOI": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7755507704785772,
+          "expected_s": 6.545673469999974,
+          "quality": 0.9833333333333336,
+          "estimated_j": 149.18105
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE27-HOME-VOI",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "STEP"
+}
