@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "STEP": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.794580329034375,
+          "expected_s": 6.385633880000205,
+          "quality": 1.0,
+          "estimated_j": 137.01460000000003
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE28-STEP",
+      "mode": "adaptive"
+    },
+    "VOI": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7910043378663395,
+          "expected_s": 6.537097604999962,
+          "quality": 1.0,
+          "estimated_j": 138.93695000000002
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE28-VOI",
+      "mode": "adaptive"
+    },
+    "CAP": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.784981008392335,
+          "expected_s": 6.227613025000119,
+          "quality": 0.9833333333333332,
+          "estimated_j": 135.29139999999998
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE28-CAP",
+      "mode": "adaptive"
+    },
+    "RESERVE": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7978092355185606,
+          "expected_s": 6.280167574999996,
+          "quality": 1.0,
+          "estimated_j": 132.28064999999998
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE28-RESERVE",
+      "mode": "adaptive"
+    },
+    "PRED-HOME": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7972216082877689,
+          "expected_s": 6.3164204999999125,
+          "quality": 1.0,
+          "estimated_j": 131.42705
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE28-PRED-HOME",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "RESERVE"
+}
