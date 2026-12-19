@@ -47,9 +47,10 @@ jobs:
       - run: python SPEACE-WSNE-29/test_piano.py
       - run: python SPEACE-WSNE-30/test_piano.py
       - run: python SPEACE-WSNE-31/test_piano.py
-      - name: Ricostruzione delle fasi 20-31
+      - run: python SPEACE-WSNE-32/test_piano.py
+      - name: Ricostruzione delle fasi 20-32
         shell: bash
         run: |
-          for n in 20 21 22 23 24 25 26 27 28 29 30 31; do
+          for n in 20 21 22 23 24 25 26 27 28 29 30 31 32; do
             python "SPEACE-WSNE-$n/replica.py" || exit 1
           done

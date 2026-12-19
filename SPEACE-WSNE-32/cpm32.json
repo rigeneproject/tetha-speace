@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "RANDOM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7837158742384451,
+          "expected_s": 6.824179699999786,
+          "quality": 1.0,
+          "estimated_j": 145.4999
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE32-RANDOM",
+      "mode": "adaptive"
+    },
+    "TRANSFER-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7836662440164939,
+          "expected_s": 6.738799779999863,
+          "quality": 0.9983333333333334,
+          "estimated_j": 147.90005
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE32-TRANSFER-META",
+      "mode": "adaptive"
+    },
+    "LOCAL-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7862509986173944,
+          "expected_s": 6.698412899999949,
+          "quality": 1.0,
+          "estimated_j": 145.73415
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE32-LOCAL-META",
+      "mode": "adaptive"
+    },
+    "COUNTERFACTUAL-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7635779493956724,
+          "expected_s": 7.586510169999974,
+          "quality": 1.0,
+          "estimated_j": 170.22095
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE32-COUNTERFACTUAL-META",
+      "mode": "adaptive"
+    },
+    "REVERSIBLE-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7621479574711596,
+          "expected_s": 7.609720680000055,
+          "quality": 0.9983333333333334,
+          "estimated_j": 168.7111
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE32-REVERSIBLE-META",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "LOCAL-META"
+}
