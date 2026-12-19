@@ -2,22 +2,22 @@
 
 Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. Nelle ultime prove la rete modulare FG apprende con risorse limitate su una RTX 3060 Laptop da 6 GiB.
 
-**[Fase 30 · Validazione causale e trasferimento della memoria delle politiche](SPEACE-WSNE-30/README.md)**
+**[Fase 31 · Memoria metacognitiva selettiva e prevenzione del trasferimento negativo](SPEACE-WSNE-31/README.md)**
 
-META registra il 2,73% di errore globale in più rispetto a RANDOM (p = 0,05078). TRANSFER-META ha la MSE globale media più bassa e il punteggio CPM01 più alto, con un vantaggio incerto rispetto al rilascio casuale.
+AUTONOMOUS-META esclude la memoria in 6 sequenze su 20. Il danno medio rispetto a RANDOM aumenta del 17,46% rispetto al trasferimento integrale (p = 0,625). RANDOM ottiene la MSE globale media più bassa e il punteggio CPM01 più alto.
 
-[Manuale PDF](SPEACE-WSNE-30/Manuale-WSNE-30.pdf) · [Word](SPEACE-WSNE-30/Manuale-WSNE-30.docx) · [Formule e procedura](SPEACE-WSNE-30/metodo.md) · [Protocollo prima della raccolta](https://github.com/rigeneproject/tetha-speace/commit/102a7686518fb72c10737c2709ded117acda808f) · [Origine delle memorie](SPEACE-WSNE-30/memoria.csv)
+[Manuale PDF](SPEACE-WSNE-31/Manuale-WSNE-31.pdf) · [Word](SPEACE-WSNE-31/Manuale-WSNE-31.docx) · [Formule e procedura](SPEACE-WSNE-31/metodo.md) · [Protocollo prima della raccolta](https://github.com/rigeneproject/tetha-speace/commit/9dcc7a50f00331da9e57a8b5f15a36ab8437998d) · [Scelte per finestra](SPEACE-WSNE-31/interventi.csv)
 
-![Precisione per regime e consumi GPU](SPEACE-WSNE-30/costi.svg)
+![Peso della memoria ed esclusioni definitive](SPEACE-WSNE-31/effetti.svg)
 
 ## Riprodurre i risultati
 
-Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–30 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
+Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–31 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
 
 ~~~shell
 python -m pip install numpy==2.5.5
-python SPEACE-WSNE-30/test_piano.py
-python SPEACE-WSNE-30/replica.py
+python SPEACE-WSNE-31/test_piano.py
+python SPEACE-WSNE-31/replica.py
 ~~~
 
 Una nuova raccolta richiede anche PyTorch, CUDA e NVML. I pesi di terzi e il modulo CPM01 restano esterni. Consultare il [download di Theta](SPEACE-WSNE-01/download.ps1), le [versioni](SPEACE-WSNE-01/requirements.txt) e le istruzioni della singola fase.
@@ -58,8 +58,11 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 | [28](SPEACE-WSNE-28/README.md) | La riserva protegge i cicli finali? | PRED-HOME contro CAP sulla MSE finale | Criterio superato, MSE finale −52,22% |
 | [29](SPEACE-WSNE-29/README.md) | Quando liberare la riserva? | META contro RESERVE sulla MSE globale | Criterio mancato, MSE globale −0,26% |
 | [30](SPEACE-WSNE-30/README.md) | La politica appresa supera il rilascio casuale? | META contro RANDOM e trasferimento STR/IID | Criterio mancato, MSE globale +2,73% |
+| [31](SPEACE-WSNE-31/README.md) | Quando escludere una memoria? | Danno medio di AUTONOMOUS-META rispetto a TRANSFER-META | Criterio mancato, danno medio +17,46% |
 
 ## Glossario
+
+- **AUTONOMOUS-META** combina similarità e qualità delle previsioni. Può abbandonare una memoria dopo due segnali negativi consecutivi.
 
 - **PERSIST-META** riutilizza la politica dello stesso regime con un altro seme. **TRANSFER-META** parte dalla politica del regime opposto.
 
@@ -81,4 +84,4 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 
 ## English summary
 
-This repository tracks 30 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 30 compares learning against random release and tests policy memory within and across regimes over 100 GPU runs. GPU energy includes background activity. The results do not establish transfer to large models.
+This repository tracks 31 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 31 tests selective transfer against full transfer and measures excess error over random release across 100 GPU runs. GPU energy includes background activity. The results do not establish transfer to large models.

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664">
+  <title>Danno rispetto a RANDOM e consumi GPU</title>
+  <rect width="1120" height="664" fill="#f7fafc" />
+  <text x="44" y="55" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="31" font-weight="700" text-anchor="start">Quanto errore si aggiunge rispetto a RANDOM?</text>
+  <text x="44" y="90" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" text-anchor="start">Solo le perdite di precisione contribuiscono al danno medio. Un valore più basso è preferibile.</text>
+  <text x="44" y="145" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">Politica</text>
+  <text x="248" y="145" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">STR · strutturato</text>
+  <text x="665" y="145" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">IID · casuale</text>
+  <text x="44" y="191" fill="#426785" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" text-anchor="start">RANDOM</text>
+  <line x1="248" y1="185" x2="248.0" y2="185" stroke="#426785" stroke-width="14" />
+  <text x="630" y="191" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000000</text>
+  <line x1="665" y1="185" x2="665.0" y2="185" stroke="#426785" stroke-width="14" />
+  <text x="1047" y="191" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000000</text>
+  <line x1="44" y1="210" x2="1064" y2="210" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="239" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" text-anchor="start">TRANSFER-META</text>
+  <line x1="248" y1="233" x2="496.96299999999997" y2="233" stroke="#ad491b" stroke-width="14" />
+  <text x="630" y="239" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000260</text>
+  <line x1="665" y1="233" x2="695.925" y2="233" stroke="#ad491b" stroke-width="14" />
+  <text x="1047" y="239" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000032</text>
+  <line x1="44" y1="258" x2="1064" y2="258" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="287" fill="#426785" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" text-anchor="start">WEIGHTED-TRANSFER</text>
+  <line x1="248" y1="281" x2="494.351" y2="281" stroke="#426785" stroke-width="14" />
+  <text x="630" y="287" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000257</text>
+  <line x1="665" y1="281" x2="732.003" y2="281" stroke="#426785" stroke-width="14" />
+  <text x="1047" y="287" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000070</text>
+  <line x1="44" y1="306" x2="1064" y2="306" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="335" fill="#426785" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" text-anchor="start">GATED-TRANSFER</text>
+  <line x1="248" y1="329" x2="513.0" y2="329" stroke="#426785" stroke-width="14" />
+  <text x="630" y="335" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000277</text>
+  <line x1="665" y1="329" x2="717.242" y2="329" stroke="#426785" stroke-width="14" />
+  <text x="1047" y="335" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000055</text>
+  <line x1="44" y1="354" x2="1064" y2="354" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="383" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" text-anchor="start">AUTONOMOUS-META</text>
+  <line x1="248" y1="377" x2="484.592" y2="377" stroke="#006c66" stroke-width="14" />
+  <text x="630" y="383" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000247</text>
+  <line x1="665" y1="377" x2="757.16" y2="377" stroke="#006c66" stroke-width="14" />
+  <text x="1047" y="383" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,000096</text>
+  <line x1="44" y1="402" x2="1064" y2="402" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="451" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">Energia lorda della GPU per sequenza</text>
+  <text x="44" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">RANDOM</text>
+  <text x="44" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">142,93 J</text>
+  <text x="44" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 145,63 J</text>
+  <text x="253" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">TRANSFER-META</text>
+  <text x="253" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">150,27 J</text>
+  <text x="253" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 154,56 J</text>
+  <text x="462" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">WEIGHTED-TRANSFER</text>
+  <text x="462" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">151,87 J</text>
+  <text x="462" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 157,66 J</text>
+  <text x="671" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">GATED-TRANSFER</text>
+  <text x="671" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">142,68 J</text>
+  <text x="671" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 143,14 J</text>
+  <text x="880" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">AUTONOMOUS-META</text>
+  <text x="880" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">150,74 J</text>
+  <text x="880" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 151,29 J</text>
+  <text x="44" y="614" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" text-anchor="start">Ogni politica è valutata su 10 semi per regime. La misura NVML include l’attività di fondo dell’intera GPU.</text>
+</svg>

@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "RANDOM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7884567507449266,
+          "expected_s": 6.619674029999942,
+          "quality": 1.0,
+          "estimated_j": 142.93374999999997
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE31-RANDOM",
+      "mode": "adaptive"
+    },
+    "TRANSFER-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7812721160373194,
+          "expected_s": 6.832260295000014,
+          "quality": 0.9983333333333334,
+          "estimated_j": 150.26545000000002
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE31-TRANSFER-META",
+      "mode": "adaptive"
+    },
+    "WEIGHTED-TRANSFER": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7824722456924932,
+          "expected_s": 6.821315019999929,
+          "quality": 1.0,
+          "estimated_j": 151.8703
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE31-WEIGHTED-TRANSFER",
+      "mode": "adaptive"
+    },
+    "GATED-TRANSFER": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7867862000808776,
+          "expected_s": 6.639498259999982,
+          "quality": 0.9983333333333334,
+          "estimated_j": 142.67514999999997
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE31-GATED-TRANSFER",
+      "mode": "adaptive"
+    },
+    "AUTONOMOUS-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7819730836935213,
+          "expected_s": 6.793110534999959,
+          "quality": 0.9983333333333334,
+          "estimated_j": 150.74405000000002
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE31-AUTONOMOUS-META",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "RANDOM"
+}
