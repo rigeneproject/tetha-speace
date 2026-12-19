@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "RESERVE": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7886771383573424,
+          "expected_s": 6.537417129999926,
+          "quality": 1.0,
+          "estimated_j": 150.0962
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE30-RESERVE",
+      "mode": "adaptive"
+    },
+    "RANDOM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7914427026955961,
+          "expected_s": 6.385868100000084,
+          "quality": 0.9983333333333334,
+          "estimated_j": 145.64165
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE30-RANDOM",
+      "mode": "adaptive"
+    },
+    "META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7902575300484933,
+          "expected_s": 6.502177810000012,
+          "quality": 1.0,
+          "estimated_j": 146.01304999999996
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE30-META",
+      "mode": "adaptive"
+    },
+    "PERSIST-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7893738621254035,
+          "expected_s": 6.484530034999944,
+          "quality": 0.9983333333333334,
+          "estimated_j": 145.69340000000003
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE30-PERSIST-META",
+      "mode": "adaptive"
+    },
+    "TRANSFER-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.794726252431627,
+          "expected_s": 6.321197865000068,
+          "quality": 1.0,
+          "estimated_j": 142.76495
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE30-TRANSFER-META",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "TRANSFER-META"
+}

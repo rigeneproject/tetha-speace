@@ -1,0 +1,173 @@
+"""Riscontro dei costi e del test dai soli CSV e dal riepilogo."""
+from collections import defaultdict
+import csv
+from itertools import product
+import json
+from math import isclose
+from pathlib import Path
+from statistics import mean,median
+
+
+def grouped(name):
+    result = defaultdict(list)
+    with open(name+".csv",newline="") as src:
+        for row in csv.DictReader(src):
+            result[int(row["seed"]),row["flow"],row["group"]].append(row)
+    return result
+
+
+def near(x,y):
+    assert isclose(float(x),float(y),rel_tol=1e-10,abs_tol=1e-10),(x,y)
+
+
+def validate():
+    costs = grouped("costi")
+    cycles = grouped("cicli")
+    forks = grouped("rami")
+    absences = grouped("assenze")
+    budgets = grouped("bilancio")
+    results = json.loads(Path("risultati.json").read_bytes())
+    assert len(costs)==100 and set(costs)==set(cycles)==set(absences)
+    assert set(forks)==set(costs)
+    assert set(budgets)==set(costs)
+    measured = {}
+    for key,rows in costs.items():
+        seed,flow,g = key
+        assert len(rows)==1
+        item = rows[0]
+        seq = cycles[key]
+        assert [int(r["cycle"]) for r in seq]==list(range(1,38))
+        for field in ("joules","seconds","steps","alt_steps"):
+            near(sum(float(x[field]) for x in seq),item[field])
+        near(float(item["steps"])+float(item["alt_steps"]),item["total_steps"])
+        near(float(item["joules"])-float(item["seconds"])*float(item["idle_w"]),item["net"])
+        branches = forks.get(key,[])
+        ledger = budgets[key]
+        active = 0
+        assert len(ledger)==37
+        for b,r in zip(ledger,seq):
+            active += int(r["steps"])+int(r["alt_steps"])
+            assert int(b["used"])==active and b["cycle"]==r["cycle"]
+            assert active<=2240
+        near(mean(float(x["mse"]) for x in seq[4:32]),item["early"])
+        near(mean(float(x["mse"]) for x in seq[4:]),item["global_mse"])
+        for label,target,estimate,ref in [("steps","sample","demand",60),("j","observed_j","forecast_j",4)]:
+            near(mean(abs(float(b[target])-float(b[estimate])) for b in ledger[1:]),item["mae_"+label])
+            near(mean(abs(float(b[target])-ref) for b in ledger[1:]),item["fixed_"+label])
+        near(sum(int(b["limited"]) for b in ledger),item["limited"])
+        near(mean(float(x["mse"]) for x in seq[-5:]),item["tail"])
+        near(mean(float(x["mse"]) for x in seq[4:12]),item["start_mse"])
+        measured[key] = float(item["global_mse"])
+        near(sum(int(x["alt_steps"]) for x in branches),item["alt_steps"])
+        near(sum(int(x["fork"]) for x in branches),item["forks"])
+        near(len(branches),item["choices"])
+        near(sum(bool(x["effect"]) for x in branches),item["completed"])
+        for x in branches:
+            selected = x["VOI"]=="1" and int(x["available"])>=48
+            if selected:
+                selected = selected and float(x["energy_left"])>=float(x["estimated_j"])
+            assert selected==bool(int(x["fork"]))
+            assert int(x["UNC"])==int(float(x["uncertainty"])>=.03)
+            assert int(x["VOI"])==int(float(x["value"])>float(x["cost"]))
+            assert int(x["action"])==int(float(x["score"])>float(x["price"]))
+            if x["end"]:
+                assert 3<=int(x["end"])-int(x["decision"])<=6
+            assert bool(x["effect"])==(selected and bool(x["end"]))
+            if selected:
+                assert int(x["alt_steps"])==(24 if x["action"]=="0" else int(x["auto_steps"]))
+            else:
+                assert x["alt_steps"]=="0" and not any(x[k] for k in ("auto_steps","auto_mse","full_mse","flip"))
+            if x["effect"]:
+                near(min(1,float(x["auto_mse"])*20)-min(1,float(x["full_mse"])*20),x["effect"])
+        gaps = absences[key]
+        near(len(gaps),item["episodes"])
+        assert all(int(x["return_cycle"])-int(x["exit_cycle"])==4 for x in gaps)
+        near(mean(float(x["pre_mse"]) for x in gaps),item["suspended"])
+    for name in ("RESERVE","RANDOM","META","PERSIST-META","TRANSFER-META"):
+        seq = [r for key,rows in cycles.items() if key[-1]==name for r in rows]
+        early = mean(float(r["mse"]) for r in seq if 5<=int(r["cycle"])<=32)
+        late = [mean(float(r["mse"]) for r in seq if int(r["cycle"])==c) for c in range(33,38)]
+        print(name,"MSE 5-32",round(early,6),"33-37",[round(x,6) for x in late])
+        for empty in (True,False):
+            sub = [float(rows[0]["tail"]) for key,rows in costs.items()
+                   if key[-1]==name and (int(rows[0]["exhausted"])>0)==empty]
+            if sub:
+                print(name,"esaurimento",empty,len(sub),round(mean(sub),6))
+    diff = [mean(measured[s,f,"META"]-measured[s,f,"RANDOM"] for f in ("STR","IID"))
+            for s in range(3301,3311)]
+    count = sum(abs(sum(v))>=abs(sum(diff))-1e-13 for v in product(*[(x,-x) for x in diff]))
+    test = results["comparisons"]["META-RANDOM"]["global_mse"]
+    near(test["delta"],mean(diff))
+    near(test["p"],count/1024)
+    print("Test indipendente",count,"/ 1024")
+    actions = grouped("interventi")
+    assert set(actions)=={k for k in costs if k[-1]!="RESERVE"}
+    weighted = defaultdict(list)
+    for key,windows in actions.items():
+        assert [int(w["start"]) for w in windows]==list(range(1,37,3))
+        for w in windows:
+            p = float(w["p"])
+            a = int(w["release"])
+            assert a==int(float(w["draw"])<p)
+            score = float(w["value"])
+            assert p==(.75 if score>0 else .25 if score<0 else .5)
+            predictions = [float(w[k])/(p if a else p-1) for k in ("u1","u2","u3")]
+            near(mean(predictions),w["target"])
+            weighted[key[-1]].append(predictions+[mean(predictions)])
+    sources = grouped("memoria")
+    assert set(sources)==set(costs)
+    for (seed,flow,g),items in sources.items():
+        assert len(items)==1
+        src = items[0]
+        if g in ("PERSIST-META","TRANSFER-META"):
+            assert int(src["source_seed"])==seed-100 and int(src["windows"])==12
+            assert (src["source_flow"]==flow)==(g=="PERSIST-META")
+        else:
+            assert not src["source_seed"] and not src["source_flow"] and int(src["windows"])==0
+    for g,v in weighted.items():
+        assert len(v)==240
+        for name,series in zip(("first","second","third","window"),zip(*v)):
+            near(results["interventions"][g][name]["mean"],mean(series))
+        for baseline in ("RANDOM","META"):
+            count = 0
+            for (s,f,m),seq in actions.items():
+                if m==g:
+                    for a,b in zip(seq,actions[s,f,baseline]):
+                        assert a["draw"]==b["draw"]
+                        count += int(a["release"]!=b["release"])
+            near(count,results["interventions"][g]["different_"+baseline])
+    for g,stats in results["diagnostics"].items():
+        energy = [float(rows[0]["joules"]) for key,rows in costs.items() if key[-1]==g]
+        watts = [float(a["power_w"]) for key,rows in cycles.items() if key[-1]==g for a in rows]
+        near(stats["median_j"],median(energy))
+        near(stats["above250"],sum(v>250 for v in energy))
+        near(stats["median_w"],median(watts))
+        near(stats["max_w"],max(watts))
+    for group,stats in results["gates"].items():
+        rows = [x for key,seq in forks.items() if key[-1]==group for x in seq]
+        near(stats["opened"],sum(int(x["fork"]) for x in rows))
+        near(stats["low_value"],sum(1-int(x["VOI"]) for x in rows))
+        near(stats["both"]+stats["steps_only"],sum(int(x["VOI"]) and int(x["available"])<48 for x in rows))
+        near(stats["both"]+stats["energy_only"],sum(int(x["VOI"]) and bool(x["energy_left"]) and
+             float(x["energy_left"])<float(x["estimated_j"]) for x in rows))
+        near(sum(stats.values()),len(rows))
+    for label,offset in [("01-10",0),("11-20",10)]:
+        for g,stats in results["block_halves"][label].items():
+            subset_rows = [rows[0] for (_,_,method),rows in costs.items() if method==g][offset:offset+10]
+            assert len(subset_rows)==10
+            for key,avg in stats.items():
+                near(avg,mean(float(row[key]) for row in subset_rows))
+    for group,part in results["leave_one_seed_out"].items():
+        for k,rates in part.items():
+            for seed,rate in rates.items():
+                def subset(g):
+                    return mean(float(rows[0][k]) for (s,_,method),rows in costs.items()
+                                if s!=int(seed) and method==g)
+                near(rate,subset(group)/subset("RANDOM")-1)
+    for group,part in results["ALL"].items():
+        for k,v in part["mean"].items():
+            near(v,mean(float(row[0][k]) for (_,_,g),row in costs.items() if g==group))
+
+
+if __name__=="__main__":
+    validate()

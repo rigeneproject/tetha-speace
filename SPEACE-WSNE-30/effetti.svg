@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="609" viewBox="0 0 1120 609">
+  <title>Effetto di assegnazione nel corso dei tre cicli</title>
+  <rect width="1120" height="609" fill="#f7fafc" />
+  <text x="44" y="55" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="31" font-weight="700" text-anchor="start">Effetto del rilascio sull’utilità a tre cicli</text>
+  <text x="44" y="93" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" text-anchor="start">240 finestre per politica. Le barre indicano gli intervalli bootstrap al 95% sui dieci semi appaiati.</text>
+  <text x="44" y="150" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">Politica</text>
+  <text x="281" y="150" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">← Conservare</text>
+  <text x="674" y="150" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">Liberare →</text>
+  <text x="880" y="150" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">Δ utilità</text>
+  <text x="989" y="150" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">Rilasci</text>
+  <line x1="281" y1="167" x2="281" y2="409" stroke="#dce6ec" stroke-width="1" />
+  <text x="281" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">-0,051</text>
+  <line x1="403" y1="167" x2="403" y2="409" stroke="#dce6ec" stroke-width="1" />
+  <text x="403" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">-0,025</text>
+  <line x1="525" y1="167" x2="525" y2="409" stroke="#465e72" stroke-width="1.5" />
+  <text x="525" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">0,000</text>
+  <line x1="647" y1="167" x2="647" y2="409" stroke="#dce6ec" stroke-width="1" />
+  <text x="647" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">0,025</text>
+  <line x1="769" y1="167" x2="769" y2="409" stroke="#dce6ec" stroke-width="1" />
+  <text x="769" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">0,051</text>
+  <text x="44" y="205" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">RANDOM</text>
+  <line x1="436.197" y1="199" x2="732.358" y2="199" stroke="#ad491b" stroke-width="4" />
+  <line x1="436.197" y1="191" x2="436.197" y2="207" stroke="#ad491b" stroke-width="2" />
+  <line x1="732.358" y1="191" x2="732.358" y2="207" stroke="#ad491b" stroke-width="2" />
+  <circle cx="593.783" cy="199" r="8" fill="#ad491b" stroke="white" stroke-width="2" />
+  <text x="946" y="205" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="end">0,01432</text>
+  <text x="1044" y="205" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">120</text>
+  <text x="44" y="263" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">META</text>
+  <line x1="463.341" y1="257" x2="762.172" y2="257" stroke="#006c66" stroke-width="4" />
+  <line x1="463.341" y1="249" x2="463.341" y2="265" stroke="#006c66" stroke-width="2" />
+  <line x1="762.172" y1="249" x2="762.172" y2="265" stroke="#006c66" stroke-width="2" />
+  <circle cx="610.923" cy="257" r="8" fill="#006c66" stroke="white" stroke-width="2" />
+  <text x="946" y="263" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="end">0,01789</text>
+  <text x="1044" y="263" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">133</text>
+  <text x="44" y="321" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">PERSIST-META</text>
+  <line x1="495.655" y1="315" x2="750.156" y2="315" stroke="#426785" stroke-width="4" />
+  <line x1="495.655" y1="307" x2="495.655" y2="323" stroke="#426785" stroke-width="2" />
+  <line x1="750.156" y1="307" x2="750.156" y2="323" stroke="#426785" stroke-width="2" />
+  <circle cx="625.369" cy="315" r="8" fill="#426785" stroke="white" stroke-width="2" />
+  <text x="946" y="321" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="end">0,02090</text>
+  <text x="1044" y="321" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">131</text>
+  <text x="44" y="379" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">TRANSFER-META</text>
+  <line x1="542.092" y1="373" x2="769.0" y2="373" stroke="#426785" stroke-width="4" />
+  <line x1="542.092" y1="365" x2="542.092" y2="381" stroke="#426785" stroke-width="2" />
+  <line x1="769.0" y1="365" x2="769.0" y2="381" stroke="#426785" stroke-width="2" />
+  <circle cx="651.93" cy="373" r="8" fill="#426785" stroke="white" stroke-width="2" />
+  <text x="946" y="379" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="end">0,02643</text>
+  <text x="1044" y="379" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">134</text>
+  <text x="44" y="491" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" text-anchor="start">I punti stimano l’effetto dell’assegnazione randomizzata entro ciascuna politica, ponderato per probabilità inversa.</text>
+  <text x="44" y="526" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" text-anchor="start">Un effetto positivo favorisce il rilascio. L’utilità combina errore di addestramento, passi ed energia.</text>
+  <text x="44" y="561" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" text-anchor="start">RESERVE mantiene i tassi fissi. Il confronto principale tra META e RANDOM usa la MSE globale sui test.</text>
+</svg>

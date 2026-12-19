@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664">
+  <title>Lavoro complessivo e precisione globale</title>
+  <rect width="1120" height="664" fill="#f7fafc" />
+  <text x="44" y="55" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="31" font-weight="700" text-anchor="start">Quanto cambia la precisione con la memoria?</text>
+  <text x="44" y="90" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" text-anchor="start">Errore medio sui cicli 5–37 per ambiente di destinazione. Valori più bassi indicano maggiore precisione.</text>
+  <text x="44" y="145" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">Politica</text>
+  <text x="248" y="145" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">STR · strutturato</text>
+  <text x="665" y="145" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">IID · casuale</text>
+  <text x="44" y="191" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">RESERVE</text>
+  <line x1="248" y1="185" x2="507.027" y2="185" stroke="#426785" stroke-width="14" />
+  <text x="630" y="191" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,005960</text>
+  <line x1="665" y1="185" x2="930.0" y2="185" stroke="#426785" stroke-width="14" />
+  <text x="1047" y="191" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,006097</text>
+  <line x1="44" y1="210" x2="1064" y2="210" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="239" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">RANDOM</text>
+  <line x1="248" y1="233" x2="502.94100000000003" y2="233" stroke="#ad491b" stroke-width="14" />
+  <text x="630" y="239" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,005866</text>
+  <line x1="665" y1="233" x2="925.23" y2="233" stroke="#ad491b" stroke-width="14" />
+  <text x="1047" y="239" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,005987</text>
+  <line x1="44" y1="258" x2="1064" y2="258" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="287" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">META</text>
+  <line x1="248" y1="281" x2="512.337" y2="281" stroke="#006c66" stroke-width="14" />
+  <text x="630" y="287" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,006082</text>
+  <line x1="665" y1="281" x2="929.883" y2="281" stroke="#006c66" stroke-width="14" />
+  <text x="1047" y="287" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,006094</text>
+  <line x1="44" y1="306" x2="1064" y2="306" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="335" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">PERSIST-META</text>
+  <line x1="248" y1="329" x2="503.48" y2="329" stroke="#426785" stroke-width="14" />
+  <text x="630" y="335" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,005878</text>
+  <line x1="665" y1="329" x2="927.706" y2="329" stroke="#426785" stroke-width="14" />
+  <text x="1047" y="335" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,006044</text>
+  <line x1="44" y1="354" x2="1064" y2="354" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="383" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">TRANSFER-META</text>
+  <line x1="248" y1="377" x2="499.687" y2="377" stroke="#426785" stroke-width="14" />
+  <text x="630" y="383" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,005791</text>
+  <line x1="665" y1="377" x2="925.961" y2="377" stroke="#426785" stroke-width="14" />
+  <text x="1047" y="383" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,006004</text>
+  <line x1="44" y1="402" x2="1064" y2="402" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="451" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">Energia lorda della GPU per sequenza</text>
+  <text x="44" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">RESERVE</text>
+  <text x="44" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">150,10 J</text>
+  <text x="44" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 149,26 J</text>
+  <text x="253" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">RANDOM</text>
+  <text x="253" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">145,64 J</text>
+  <text x="253" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 149,01 J</text>
+  <text x="462" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">META</text>
+  <text x="462" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">146,01 J</text>
+  <text x="462" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 147,60 J</text>
+  <text x="671" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">PERSIST-META</text>
+  <text x="671" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">145,69 J</text>
+  <text x="671" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 149,80 J</text>
+  <text x="880" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">TRANSFER-META</text>
+  <text x="880" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">142,76 J</text>
+  <text x="880" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 144,50 J</text>
+  <text x="44" y="614" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" text-anchor="start">Ogni politica è valutata su 10 semi per regime. La misura NVML include l’attività di fondo dell’intera GPU.</text>
+</svg>
