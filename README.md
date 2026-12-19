@@ -2,22 +2,22 @@
 
 Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. Nelle ultime prove la rete modulare FG apprende con risorse limitate su una RTX 3060 Laptop da 6 GiB.
 
-**[Fase 28 · Omeostasi prospettica e riserva energetica anticipatoria](SPEACE-WSNE-28/README.md)**
+**[Fase 29 · Metapianificazione causale e regolazione autonoma della riserva](SPEACE-WSNE-29/README.md)**
 
-Rispetto a CAP, PRED-HOME riduce del 52,22% la MSE degli ultimi cinque cicli, con un aumento del 12,52% nei cicli 5–32. La riserva fissa offre precisione finale simile e ottiene il punteggio CPM01 più alto. Il risparmio energetico resta incerto.
+META riduce la MSE globale dello 0,26% rispetto a RESERVE, sotto il 5% richiesto (p = 0,852). STEPS ha la MSE media più bassa ed ENERGY il punteggio CPM01 più alto. I picchi NVML rendono incerto il risparmio energetico.
 
-[Manuale PDF](SPEACE-WSNE-28/Manuale-WSNE-28.pdf) · [Manuale Word](SPEACE-WSNE-28/Manuale-WSNE-28.docx) · [Procedura e formule](SPEACE-WSNE-28/metodo.md) · [Protocollo prima della raccolta](https://github.com/rigeneproject/tetha-speace/commit/d96edf72f10d547abd92292b76745498998028fe) · [Bilancio per ciclo](SPEACE-WSNE-28/bilancio.csv)
+[Manuale PDF](SPEACE-WSNE-29/Manuale-WSNE-29.pdf) · [Word](SPEACE-WSNE-29/Manuale-WSNE-29.docx) · [Formule e procedura](SPEACE-WSNE-29/metodo.md) · [Protocollo prima della raccolta](https://github.com/rigeneproject/tetha-speace/commit/e686040041abd747b721c87622716e95357c588a) · [Interventi randomizzati](SPEACE-WSNE-29/interventi.csv)
 
-![Lavoro di deliberazione ed errore nei cinque cicli finali](SPEACE-WSNE-28/costi.svg)
+![Effetto di liberare risorse lungo la finestra di tre cicli](SPEACE-WSNE-29/effetti.svg)
 
 ## Riprodurre i risultati
 
-Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–28 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
+Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–29 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
 
 ~~~shell
 python -m pip install numpy==2.5.5
-python SPEACE-WSNE-28/test_piano.py
-python SPEACE-WSNE-28/replica.py
+python SPEACE-WSNE-29/test_piano.py
+python SPEACE-WSNE-29/replica.py
 ~~~
 
 Una nuova raccolta richiede anche PyTorch, CUDA e NVML. I pesi di terzi e il modulo CPM01 restano esterni. Consultare il [download di Theta](SPEACE-WSNE-01/download.ps1), le [versioni](SPEACE-WSNE-01/requirements.txt) e le istruzioni della singola fase.
@@ -56,8 +56,11 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 | [26](SPEACE-WSNE-26/README.md) | Quando simulare l’alternativa? | Costo dei rami e precisione di VOI rispetto a CF | Criterio superato, meno passi scartati in 10 semi su 10 |
 | [27](SPEACE-WSNE-27/README.md) | Come distribuire un budget limitato? | HOME-VOI contro VOI su lavoro e precisione | Criterio mancato per la MSE globale |
 | [28](SPEACE-WSNE-28/README.md) | La riserva protegge i cicli finali? | PRED-HOME contro CAP sulla MSE finale | Criterio superato, MSE finale −52,22% |
+| [29](SPEACE-WSNE-29/README.md) | Quando liberare la riserva? | META contro RESERVE sulla MSE globale | Criterio mancato, MSE globale −0,26% |
 
 ## Glossario
+
+- Nella fase 29 **STEPS** adatta il tasso dei passi, **ENERGY** quello dei joule e **META** impara dai risultati di 240 interventi randomizzati sui due tassi.
 
 - **RESERVE** protegge una quantità fissa di passi e joule per ciclo futuro. **PRED-HOME** la aggiorna usando domanda e consumi passati.
 
@@ -75,4 +78,4 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 
 ## English summary
 
-This repository tracks 28 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 28 compares five policies across 100 GPU runs, testing whether fixed or adaptive reserves protect performance in the final five cycles. GPU energy includes background activity. The results do not establish transfer to large models.
+This repository tracks 29 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 29 compares five policies across 100 GPU runs and estimates the effects of 240 randomized reserve decisions over three cycles. GPU energy includes background activity. The results do not establish transfer to large models.

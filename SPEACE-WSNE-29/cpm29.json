@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "CAP": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7754643009288511,
+          "expected_s": 6.393878405000083,
+          "quality": 0.9750000000000002,
+          "estimated_j": 132.54595000000003
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE29-CAP",
+      "mode": "adaptive"
+    },
+    "RESERVE": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7834606943055432,
+          "expected_s": 6.554255059999917,
+          "quality": 1.0,
+          "estimated_j": 173.73915
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE29-RESERVE",
+      "mode": "adaptive"
+    },
+    "STEPS": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7941382963479124,
+          "expected_s": 6.261467474999966,
+          "quality": 1.0,
+          "estimated_j": 151.5328
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE29-STEPS",
+      "mode": "adaptive"
+    },
+    "ENERGY": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7952319288910658,
+          "expected_s": 6.356809419999967,
+          "quality": 1.0,
+          "estimated_j": 136.80339999999998
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE29-ENERGY",
+      "mode": "adaptive"
+    },
+    "META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7925261710241023,
+          "expected_s": 6.496434534999838,
+          "quality": 1.0,
+          "estimated_j": 135.72050000000002
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE29-META",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "ENERGY"
+}

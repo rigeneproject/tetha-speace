@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="550" viewBox="0 0 1120 550">
+  <title>Utilità di liberare la riserva nei tre cicli della finestra</title>
+  <rect width="1120" height="550" fill="#f7fafc" />
+  <text x="44" y="55" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="31" font-weight="700" text-anchor="start">Quanto dura l’effetto di liberare risorse?</text>
+  <text x="44" y="93" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" text-anchor="start">META · 240 assegnazioni in 20 sequenze. Valori positivi favoriscono la riduzione della riserva.</text>
+  <text x="44" y="147" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">Periodo</text>
+  <text x="302" y="147" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="start">← Conservare</text>
+  <text x="802" y="147" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="16" font-weight="400" text-anchor="end">Liberare →</text>
+  <text x="1068" y="147" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="end">Δ utilità</text>
+  <line x1="312" y1="167" x2="312" y2="409" stroke="#dce6ec" stroke-width="1" />
+  <text x="312" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">-0,073</text>
+  <line x1="432" y1="167" x2="432" y2="409" stroke="#dce6ec" stroke-width="1" />
+  <text x="432" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">-0,037</text>
+  <line x1="552" y1="167" x2="552" y2="409" stroke="#465e72" stroke-width="1.5" />
+  <text x="552" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">0,000</text>
+  <line x1="672" y1="167" x2="672" y2="409" stroke="#dce6ec" stroke-width="1" />
+  <text x="672" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">0,037</text>
+  <line x1="792" y1="167" x2="792" y2="409" stroke="#dce6ec" stroke-width="1" />
+  <text x="792" y="435" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="middle">0,073</text>
+  <text x="44" y="205" fill="#426785" font-family="Segoe UI, sans-serif" font-size="18" font-weight="500" text-anchor="start">1° ciclo · scelta</text>
+  <line x1="516.299" y1="199" x2="792.0" y2="199" stroke="#426785" stroke-width="4" />
+  <line x1="516.299" y1="191" x2="516.299" y2="207" stroke="#426785" stroke-width="2" />
+  <line x1="792.0" y1="191" x2="792.0" y2="207" stroke="#426785" stroke-width="2" />
+  <circle cx="659.663" cy="199" r="8" fill="#426785" stroke="white" stroke-width="2" />
+  <text x="1068" y="205" fill="#426785" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="end">0,03285</text>
+  <text x="44" y="263" fill="#426785" font-family="Segoe UI, sans-serif" font-size="18" font-weight="500" text-anchor="start">2° ciclo · conferma</text>
+  <line x1="527.654" y1="257" x2="673.143" y2="257" stroke="#426785" stroke-width="4" />
+  <line x1="527.654" y1="249" x2="527.654" y2="265" stroke="#426785" stroke-width="2" />
+  <line x1="673.143" y1="249" x2="673.143" y2="265" stroke="#426785" stroke-width="2" />
+  <circle cx="596.298" cy="257" r="8" fill="#426785" stroke="white" stroke-width="2" />
+  <text x="1068" y="263" fill="#426785" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="end">0,01351</text>
+  <text x="44" y="321" fill="#426785" font-family="Segoe UI, sans-serif" font-size="18" font-weight="500" text-anchor="start">3° ciclo · ripristino</text>
+  <line x1="509.563" y1="315" x2="638.669" y2="315" stroke="#426785" stroke-width="4" />
+  <line x1="509.563" y1="307" x2="509.563" y2="323" stroke="#426785" stroke-width="2" />
+  <line x1="638.669" y1="307" x2="638.669" y2="323" stroke="#426785" stroke-width="2" />
+  <circle cx="577.643" cy="315" r="8" fill="#426785" stroke="white" stroke-width="2" />
+  <text x="1068" y="321" fill="#426785" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="end">0,00782</text>
+  <text x="44" y="379" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">Intera finestra</text>
+  <line x1="550.084" y1="373" x2="677.931" y2="373" stroke="#006c66" stroke-width="4" />
+  <line x1="550.084" y1="365" x2="550.084" y2="381" stroke="#006c66" stroke-width="2" />
+  <line x1="677.931" y1="365" x2="677.931" y2="381" stroke="#006c66" stroke-width="2" />
+  <circle cx="611.201" cy="373" r="8" fill="#006c66" stroke="white" stroke-width="2" />
+  <text x="1068" y="379" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="end">0,01806</text>
+  <text x="44" y="483" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" text-anchor="start">Punti e barre indicano la media ponderata per probabilità di assegnazione e l’intervallo bootstrap al 95%.</text>
+  <text x="44" y="514" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" text-anchor="start">Il ricampionamento mantiene insieme i due flussi di ogni seme. L’utilità combina errore di training, passi e joule.</text>
+</svg>
