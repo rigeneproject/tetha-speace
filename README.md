@@ -2,22 +2,22 @@
 
 Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. Nelle ultime prove la rete modulare FG apprende con risorse limitate su una RTX 3060 Laptop da 6 GiB.
 
-**[Fase 32 · Metacognizione controfattuale della memoria, validazione dell’utilità effettiva e selezione reversibile delle esperienze](SPEACE-WSNE-32/README.md)**
+**[Fase 33 · Memoria dormiente, riconoscimento del ritorno ambientale e riattivazione autonoma delle esperienze](SPEACE-WSNE-33/README.md)**
 
-REVERSIBLE-META ottiene la MSE globale media più bassa. Rispetto al trasferimento integrale il danno medio diminuisce del 44,16% (p = 0,078125) e l’energia cresce del 14,07%. Il criterio congiunto fallisce. In 17 verifiche durante la sospensione la memoria non torna vantaggiosa.
+RETURN-META recupera la politica in 10 ritorni strutturati su 10 e in nessuno dei 10 controlli casuali. Il recupero cambia 5 azioni. Rispetto a RESET-META, la MSE al ritorno scende dell’1,50% (p = 0,21875). Il beneficio non raggiunge le soglie prestabilite.
 
-[Manuale PDF](SPEACE-WSNE-32/Manuale-WSNE-32.pdf) · [Word](SPEACE-WSNE-32/Manuale-WSNE-32.docx) · [Formule e procedura](SPEACE-WSNE-32/metodo.md) · [Protocollo prima della raccolta](https://github.com/rigeneproject/tetha-speace/commit/c436efbf35686db20d9aa0d7aa0d96afa4123774) · [Scelte per finestra](SPEACE-WSNE-32/interventi.csv)
+[Manuale PDF](SPEACE-WSNE-33/Manuale-WSNE-33.pdf) · [Word](SPEACE-WSNE-33/Manuale-WSNE-33.docx) · [Formule e procedura](SPEACE-WSNE-33/metodo.md) · [Protocollo prima della raccolta](https://github.com/rigeneproject/tetha-speace/commit/0836d29a14ff8a3880dd9e5ccfa6ba69b9302502) · [Eventi di memoria](SPEACE-WSNE-33/memoria.csv)
 
-![Peso della memoria e sospensioni](SPEACE-WSNE-32/effetti.svg)
+![Riconoscimento e riattivazione](SPEACE-WSNE-33/effetti.svg)
 
 ## Riprodurre i risultati
 
-Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–32 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
+Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–33 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
 
 ~~~shell
 python -m pip install numpy==2.5.5
-python SPEACE-WSNE-32/test_piano.py
-python SPEACE-WSNE-32/replica.py
+python SPEACE-WSNE-33/test_piano.py
+python SPEACE-WSNE-33/replica.py
 ~~~
 
 Una nuova raccolta richiede anche PyTorch, CUDA e NVML. I pesi di terzi e il modulo CPM01 restano esterni. Consultare il [download di Theta](SPEACE-WSNE-01/download.ps1), le [versioni](SPEACE-WSNE-01/requirements.txt) e le istruzioni della singola fase.
@@ -60,8 +60,11 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 | [30](SPEACE-WSNE-30/README.md) | La politica appresa supera il rilascio casuale? | META contro RANDOM e trasferimento STR/IID | Criterio mancato, MSE globale +2,73% |
 | [31](SPEACE-WSNE-31/README.md) | Quando escludere una memoria? | Danno medio di AUTONOMOUS-META rispetto a TRANSFER-META | Criterio mancato, danno medio +17,46% |
 | [32](SPEACE-WSNE-32/README.md) | Le prove su copie aiutano a scegliere quando trasferire? | Danno medio di REVERSIBLE-META rispetto a TRANSFER-META, con riferimento locale | −44,16%, p = 0,078125. Energia +14,07% |
+| [33](SPEACE-WSNE-33/README.md) | Il recupero della politica migliora la prestazione al ritorno di A? | MSE ai cicli 28–37 in STR rispetto a RESET-META | −1,50%, p = 0,21875. Recuperi 10/10 in STR e 0/10 in IID |
 
 ## Glossario
+
+- **RETURN-META** congela la regressione temporale al cambio di regime e la recupera quando riconosce la sequenza iniziale.
 
 - **REVERSIBLE-META** verifica il beneficio dell’archivio su due copie della rete. Può sospenderlo e riattivarlo.
 
@@ -87,4 +90,4 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 
 ## English summary
 
-This repository tracks 32 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 32 tests reversible transfer with paired simulations and measures excess error over local learning across 100 GPU runs. GPU energy includes background activity. The results do not establish transfer to large models.
+This repository tracks 33 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 33 evaluates dormant policy recall in recurring and random environments across 100 GPU runs. GPU energy includes background activity. The results do not establish transfer to large models.

@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "RANDOM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7832733787578904,
+          "expected_s": 6.757077625000147,
+          "quality": 0.9983333333333334,
+          "estimated_j": 147.98915
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE33-RANDOM",
+      "mode": "adaptive"
+    },
+    "RESET-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.777324205363204,
+          "expected_s": 6.963672734999909,
+          "quality": 0.9966666666666668,
+          "estimated_j": 150.1616
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE33-RESET-META",
+      "mode": "adaptive"
+    },
+    "LOCAL-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7848197740126494,
+          "expected_s": 6.703147164999791,
+          "quality": 0.9983333333333334,
+          "estimated_j": 145.84805
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE33-LOCAL-META",
+      "mode": "adaptive"
+    },
+    "TIMER-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7843659587325094,
+          "expected_s": 6.745304064999982,
+          "quality": 0.9983333333333334,
+          "estimated_j": 143.8403
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE33-TIMER-META",
+      "mode": "adaptive"
+    },
+    "RETURN-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7836400839610608,
+          "expected_s": 6.763232595000045,
+          "quality": 0.9983333333333334,
+          "estimated_j": 145.58435
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE33-RETURN-META",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "LOCAL-META"
+}
