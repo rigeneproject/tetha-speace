@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664">
+  <title>Errore nel tratto finale e consumi GPU</title>
+  <rect width="1120" height="664" fill="#f7fafc" />
+  <text x="44" y="55" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="31" font-weight="700" text-anchor="start">Quanto errore resta nei cicli 28–37?</text>
+  <text x="44" y="90" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" text-anchor="start">MSE sulle cinque funzioni al ritorno di A in STR e nello stesso intervallo del controllo casuale IID.</text>
+  <text x="44" y="145" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">Politica</text>
+  <text x="248" y="145" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">STR · strutturato</text>
+  <text x="665" y="145" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" text-anchor="start">IID · casuale</text>
+  <text x="44" y="191" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">RESET-META</text>
+  <line x1="248" y1="185" x2="512.239" y2="185" stroke="#ad491b" stroke-width="14" />
+  <text x="630" y="191" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004904</text>
+  <line x1="665" y1="185" x2="921.518" y2="185" stroke="#ad491b" stroke-width="14" />
+  <text x="1047" y="191" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004761</text>
+  <line x1="44" y1="210" x2="1064" y2="210" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="239" fill="#426785" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">TIMER-META</text>
+  <line x1="248" y1="233" x2="512.4590000000001" y2="233" stroke="#426785" stroke-width="14" />
+  <text x="630" y="239" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004908</text>
+  <line x1="665" y1="233" x2="921.325" y2="233" stroke="#426785" stroke-width="14" />
+  <text x="1047" y="239" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004757</text>
+  <line x1="44" y1="258" x2="1064" y2="258" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="287" fill="#426785" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">RETURN-META</text>
+  <line x1="248" y1="281" x2="513.0" y2="281" stroke="#426785" stroke-width="14" />
+  <text x="630" y="287" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004918</text>
+  <line x1="665" y1="281" x2="919.8679999999999" y2="281" stroke="#426785" stroke-width="14" />
+  <text x="1047" y="287" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004730</text>
+  <line x1="44" y1="306" x2="1064" y2="306" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="335" fill="#426785" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">EARLY-RETURN-META</text>
+  <line x1="248" y1="329" x2="511.298" y2="329" stroke="#426785" stroke-width="14" />
+  <text x="630" y="335" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004887</text>
+  <line x1="665" y1="329" x2="914.977" y2="329" stroke="#426785" stroke-width="14" />
+  <text x="1047" y="335" fill="#426785" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004639</text>
+  <line x1="44" y1="354" x2="1064" y2="354" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="383" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">CAUSAL-RETURN-META</text>
+  <line x1="248" y1="377" x2="512.648" y2="377" stroke="#006c66" stroke-width="14" />
+  <text x="630" y="383" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004912</text>
+  <line x1="665" y1="377" x2="919.457" y2="377" stroke="#006c66" stroke-width="14" />
+  <text x="1047" y="383" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600" text-anchor="end">0,004722</text>
+  <line x1="44" y1="402" x2="1064" y2="402" stroke="#cfdae2" stroke-width="1" />
+  <text x="44" y="451" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">Energia lorda della GPU per sequenza</text>
+  <text x="44" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">RESET-META</text>
+  <text x="44" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">130,12 J</text>
+  <text x="44" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 119,21 J</text>
+  <text x="253" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">TIMER-META</text>
+  <text x="253" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">132,18 J</text>
+  <text x="253" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 120,42 J</text>
+  <text x="462" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">RETURN-META</text>
+  <text x="462" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">129,38 J</text>
+  <text x="462" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 119,00 J</text>
+  <text x="671" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">EARLY-RETURN-META</text>
+  <text x="671" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">127,26 J</text>
+  <text x="671" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 118,83 J</text>
+  <text x="880" y="497" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="start">CAUSAL-RETURN-META</text>
+  <text x="880" y="530" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start">130,35 J</text>
+  <text x="880" y="557" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="15" font-weight="400" text-anchor="start">Mediana 121,12 J</text>
+  <text x="44" y="614" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" text-anchor="start">Ogni politica è valutata su 10 semi per regime. La misura NVML include l’attività di fondo dell’intera GPU.</text>
+</svg>

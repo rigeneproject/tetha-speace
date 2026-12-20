@@ -2,22 +2,22 @@
 
 Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. Nelle ultime prove la rete modulare FG apprende con risorse limitate su una RTX 3060 Laptop da 6 GiB.
 
-**[Fase 33 · Memoria dormiente, riconoscimento del ritorno ambientale e riattivazione autonoma delle esperienze](SPEACE-WSNE-33/README.md)**
+**[Fase 34 · Riattivazione anticipatoria, riconoscimento probabilistico dei contesti e validazione causale del recupero delle esperienze](SPEACE-WSNE-34/README.md)**
 
-RETURN-META recupera la politica in 10 ritorni strutturati su 10 e in nessuno dei 10 controlli casuali. Il recupero cambia 5 azioni. Rispetto a RESET-META, la MSE al ritorno scende dell’1,50% (p = 0,21875). Il beneficio non raggiunge le soglie prestabilite.
+EARLY-RETURN-META recupera la memoria in 10 sequenze strutturate su 10, otto entro il ciclo 31. CAUSAL-RETURN-META non autorizza recuperi. Rispetto a RESET-META, la sua MSE al ritorno aumenta dello 0,15% (p = 1). Il criterio primario fallisce.
 
-[Manuale PDF](SPEACE-WSNE-33/Manuale-WSNE-33.pdf) · [Word](SPEACE-WSNE-33/Manuale-WSNE-33.docx) · [Formule e procedura](SPEACE-WSNE-33/metodo.md) · [Protocollo prima della raccolta](https://github.com/rigeneproject/tetha-speace/commit/0836d29a14ff8a3880dd9e5ccfa6ba69b9302502) · [Eventi di memoria](SPEACE-WSNE-33/memoria.csv)
+[Manuale PDF](SPEACE-WSNE-34/Manuale-WSNE-34.pdf) · [Word](SPEACE-WSNE-34/Manuale-WSNE-34.docx) · [Formule e procedura](SPEACE-WSNE-34/metodo.md) · [Protocollo](https://github.com/rigeneproject/tetha-speace/commit/f3956ff28eea461892fb519b432bb10fdfcd200c) · [Valutazione di ParaTTT](SPEACE-WSNE-34/paraTTT.md)
 
-![Riconoscimento e riattivazione](SPEACE-WSNE-33/effetti.svg)
+![Riconoscimento e riattivazione](SPEACE-WSNE-34/effetti.svg)
 
 ## Riprodurre i risultati
 
-Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–33 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
+Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–34 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
 
 ~~~shell
 python -m pip install numpy==2.5.5
-python SPEACE-WSNE-33/test_piano.py
-python SPEACE-WSNE-33/replica.py
+python SPEACE-WSNE-34/test_piano.py
+python SPEACE-WSNE-34/replica.py
 ~~~
 
 Una nuova raccolta richiede anche PyTorch, CUDA e NVML. I pesi di terzi e il modulo CPM01 restano esterni. Consultare il [download di Theta](SPEACE-WSNE-01/download.ps1), le [versioni](SPEACE-WSNE-01/requirements.txt) e le istruzioni della singola fase.
@@ -61,8 +61,11 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 | [31](SPEACE-WSNE-31/README.md) | Quando escludere una memoria? | Danno medio di AUTONOMOUS-META rispetto a TRANSFER-META | Criterio mancato, danno medio +17,46% |
 | [32](SPEACE-WSNE-32/README.md) | Le prove su copie aiutano a scegliere quando trasferire? | Danno medio di REVERSIBLE-META rispetto a TRANSFER-META, con riferimento locale | −44,16%, p = 0,078125. Energia +14,07% |
 | [33](SPEACE-WSNE-33/README.md) | Il recupero della politica migliora la prestazione al ritorno di A? | MSE ai cicli 28–37 in STR rispetto a RESET-META | −1,50%, p = 0,21875. Recuperi 10/10 in STR e 0/10 in IID |
+| [34](SPEACE-WSNE-34/README.md) | La verifica su copie aiuta ad anticipare il recupero? | MSE ai cicli 28–37 in STR rispetto a RESET-META | +0,15%, p = 1. Nessun recupero autorizzato |
 
 ## Glossario
+
+- **CAUSAL-RETURN-META** valuta il ritorno con tre segnali e recupera la politica solo se il vantaggio stimato su copie appaiate è positivo.
 
 - **RETURN-META** congela la regressione temporale al cambio di regime e la recupera quando riconosce la sequenza iniziale.
 
@@ -90,4 +93,4 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 
 ## English summary
 
-This repository tracks 33 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 33 evaluates dormant policy recall in recurring and random environments across 100 GPU runs. GPU energy includes background activity. The results do not establish transfer to large models.
+This repository tracks 34 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 34 evaluates early policy recall and paired validation in recurring and random environments across 100 GPU runs. GPU energy includes background activity. The results do not establish transfer to large models.

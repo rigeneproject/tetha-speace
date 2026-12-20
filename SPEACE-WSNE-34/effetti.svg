@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="708" viewBox="0 0 1120 708">
+  <title>Memoria dormiente e riattivazione in STR</title>
+  <rect width="1120" height="708" fill="#f7fafc" />
+  <text x="44" y="55" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="30" font-weight="700" text-anchor="start">Quando si riattiva la memoria in CAUSAL-RETURN-META?</text>
+  <text x="44" y="90" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="18" font-weight="400" text-anchor="start">Ogni colonna indica il primo ciclo di una finestra. Lo stato dipende solo dai segnali già osservati.</text>
+  <text x="44" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="start">Seme</text>
+  <text x="172" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Avvio</text>
+  <text x="172" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">1</text>
+  <text x="250" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Avvio</text>
+  <text x="250" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">4</text>
+  <text x="328" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Avvio</text>
+  <text x="328" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">7</text>
+  <text x="406" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">A</text>
+  <text x="406" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">10</text>
+  <text x="484" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">A</text>
+  <text x="484" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">13</text>
+  <text x="562" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">A</text>
+  <text x="562" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">16</text>
+  <text x="640" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">B</text>
+  <text x="640" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">19</text>
+  <text x="718" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">B</text>
+  <text x="718" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">22</text>
+  <text x="796" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">B</text>
+  <text x="796" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">25</text>
+  <text x="874" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Ritorno</text>
+  <text x="874" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">28</text>
+  <text x="952" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Ritorno</text>
+  <text x="952" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">31</text>
+  <text x="1030" y="134" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Ritorno</text>
+  <text x="1030" y="171" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="17" font-weight="700" text-anchor="middle">34</text>
+  <text x="44" y="212" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3701</text>
+  <rect x="137" y="189" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="212" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="189" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="212" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="189" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="212" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="189" width="70" height="35" rx="4" fill="#426785" />
+  <text x="406" y="212" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="449" y="189" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="212" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="189" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="212" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="189" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="212" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="189" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="212" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="189" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="212" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="189" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="212" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="189" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="952" y="212" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <rect x="995" y="189" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="212" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <text x="44" y="251" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3702</text>
+  <rect x="137" y="228" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="251" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="228" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="251" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="228" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="251" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="228" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="406" y="251" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="449" y="228" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="251" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="228" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="251" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="228" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="251" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="228" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="251" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="228" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="251" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="228" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="251" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="228" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="952" y="251" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <rect x="995" y="228" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="251" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <text x="44" y="290" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3703</text>
+  <rect x="137" y="267" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="290" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="267" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="290" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="267" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="290" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="267" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="406" y="290" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="449" y="267" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="290" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="267" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="290" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="267" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="290" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="267" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="290" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="267" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="290" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="267" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="290" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="267" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="952" y="290" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <rect x="995" y="267" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="290" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <text x="44" y="329" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3704</text>
+  <rect x="137" y="306" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="329" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="306" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="329" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="306" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="329" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="306" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="406" y="329" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="449" y="306" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="329" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="306" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="329" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="306" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="329" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="306" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="329" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="306" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="329" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="306" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="329" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="306" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="952" y="329" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <rect x="995" y="306" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="329" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <text x="44" y="368" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3705</text>
+  <rect x="137" y="345" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="368" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="345" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="368" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="345" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="368" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="345" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="406" y="368" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="449" y="345" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="368" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="345" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="368" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="345" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="368" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="345" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="368" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="345" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="368" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="345" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="368" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="345" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="952" y="368" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <rect x="995" y="345" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="368" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <text x="44" y="407" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3706</text>
+  <rect x="137" y="384" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="407" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="384" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="407" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="384" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="407" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="384" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="406" y="407" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="449" y="384" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="407" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="384" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="407" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="384" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="407" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="384" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="407" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="384" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="407" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="384" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="407" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="384" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="952" y="407" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <rect x="995" y="384" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="407" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <text x="44" y="446" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3707</text>
+  <rect x="137" y="423" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="446" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="423" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="446" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="423" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="446" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="423" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="406" y="446" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="449" y="423" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="446" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="423" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="446" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="423" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="446" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="423" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="446" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="423" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="446" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="423" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="446" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="423" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="952" y="446" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="995" y="423" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="446" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G-</text>
+  <text x="44" y="485" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3708</text>
+  <rect x="137" y="462" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="485" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="462" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="485" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="462" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="485" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="462" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="406" y="485" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="449" y="462" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="485" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="462" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="485" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="462" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="485" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="462" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="485" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="462" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="485" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="462" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="485" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="462" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="952" y="485" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="995" y="462" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="485" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G-</text>
+  <text x="44" y="524" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3709</text>
+  <rect x="137" y="501" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="524" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="501" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="524" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="501" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="524" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="501" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="406" y="524" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="449" y="501" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="524" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="501" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="524" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="501" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="524" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="501" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="524" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="501" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="524" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="501" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="524" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="501" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="952" y="524" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <rect x="995" y="501" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="524" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G0</text>
+  <text x="44" y="563" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">3710</text>
+  <rect x="137" y="540" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="172" y="563" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="215" y="540" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="250" y="563" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="293" y="540" width="70" height="35" rx="4" fill="#e0e9ef" />
+  <text x="328" y="563" fill="#0e2d45" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">·</text>
+  <rect x="371" y="540" width="70" height="35" rx="4" fill="#426785" />
+  <text x="406" y="563" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="449" y="540" width="70" height="35" rx="4" fill="#426785" />
+  <text x="484" y="563" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="527" y="540" width="70" height="35" rx="4" fill="#426785" />
+  <text x="562" y="563" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="605" y="540" width="70" height="35" rx="4" fill="#426785" />
+  <text x="640" y="563" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">A</text>
+  <rect x="683" y="540" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="718" y="563" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="761" y="540" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="796" y="563" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="839" y="540" width="70" height="35" rx="4" fill="#ad491b" />
+  <text x="874" y="563" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">D</text>
+  <rect x="917" y="540" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="952" y="563" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G-</text>
+  <rect x="995" y="540" width="70" height="35" rx="4" fill="#713b63" />
+  <text x="1030" y="563" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" text-anchor="middle">G-</text>
+  <text x="44" y="616" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">·   In attesa</text>
+  <text x="230" y="616" fill="#426785" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">A   Motivo riconosciuto</text>
+  <text x="510" y="616" fill="#ad491b" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">D   Memoria dormiente</text>
+  <text x="810" y="616" fill="#006c66" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" text-anchor="start">R   Memoria riattivata</text>
+  <text x="44" y="662" fill="#465e72" font-family="Segoe UI, sans-serif" font-size="17" font-weight="400" text-anchor="start">G0   Nessun contrasto utile             G-   Guadagno negativo             R*   Recupero con cambio di azione</text>
+</svg>
