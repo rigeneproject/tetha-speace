@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "EARLY-RETURN-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8804043382348089,
+          "expected_s": 0.00424095875000603,
+          "quality": 0.8805439177953774,
+          "estimated_j": 0.051525
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE35-EARLY-RETURN-META",
+      "mode": "adaptive"
+    },
+    "PARATTT-FROZEN": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8608211070227191,
+          "expected_s": 0.3895939887499935,
+          "quality": 0.8745449588171429,
+          "estimated_j": 8.8688375
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE35-PARATTT-FROZEN",
+      "mode": "adaptive"
+    },
+    "PARATTT-EXACT": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8726528881503753,
+          "expected_s": 0.5298963499999673,
+          "quality": 0.89147930448522,
+          "estimated_j": 11.7316875
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE35-PARATTT-EXACT",
+      "mode": "adaptive"
+    },
+    "PARATTT-PICARD-2": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8736481118122511,
+          "expected_s": 0.42158096124999245,
+          "quality": 0.8885252168462079,
+          "estimated_j": 8.928049999999999
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE35-PARATTT-PICARD-2",
+      "mode": "adaptive"
+    },
+    "PARATTT-PICARD-4": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8648730839453553,
+          "expected_s": 0.7544232325000166,
+          "quality": 0.8912282816478806,
+          "estimated_j": 15.976400000000002
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE35-PARATTT-PICARD-4",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "EARLY-RETURN-META"
+}

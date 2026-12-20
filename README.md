@@ -1,23 +1,21 @@
 # SPEACE-WSNE · Neuroplasticità e apprendimento continuo
 
-Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. Nelle ultime prove la rete modulare FG apprende con risorse limitate su una RTX 3060 Laptop da 6 GiB.
+Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. La fase 35 studia il riconoscimento dei regimi tramite ParaTTT su una RTX 3060 Laptop da 6 GiB.
 
-**[Fase 34 · Riattivazione anticipatoria, riconoscimento probabilistico dei contesti e validazione causale del recupero delle esperienze](SPEACE-WSNE-34/README.md)**
+**[Fase 35 · Neuroplasticità temporale tramite ParaTTT, memoria parametrica rapida e riconoscimento adattivo dei regimi ambientali](SPEACE-WSNE-35/README.md)**
 
-EARLY-RETURN-META recupera la memoria in 10 sequenze strutturate su 10, otto entro il ciclo 31. CAUSAL-RETURN-META non autorizza recuperi. Rispetto a RESET-META, la sua MSE al ritorno aumenta dello 0,15% (p = 1). Il criterio primario fallisce.
+PARATTT-EXACT riduce il Brier del 9,15% rispetto a EARLY e i falsi allarmi dal 46,93% al 14,77%. Rileva meno ritorni e richiede più energia. Il criterio congiunto fallisce. CPM01 preferisce EARLY.
 
-[Manuale PDF](SPEACE-WSNE-34/Manuale-WSNE-34.pdf) · [Word](SPEACE-WSNE-34/Manuale-WSNE-34.docx) · [Formule e procedura](SPEACE-WSNE-34/metodo.md) · [Protocollo](https://github.com/rigeneproject/tetha-speace/commit/f3956ff28eea461892fb519b432bb10fdfcd200c) · [Valutazione di ParaTTT](SPEACE-WSNE-34/paraTTT.md)
-
-![Riconoscimento e riattivazione](SPEACE-WSNE-34/effetti.svg)
+[Manuale PDF](SPEACE-WSNE-35/Manuale-WSNE-35.pdf) · [Word](SPEACE-WSNE-35/Manuale-WSNE-35.docx) · [Formule e procedura](SPEACE-WSNE-35/metodo.md) · [Protocollo](https://github.com/rigeneproject/tetha-speace/commit/d1c92a6e256df0d15cab16a101cde7c9cb195677) · [Misure](SPEACE-WSNE-35/costi.csv)
 
 ## Riprodurre i risultati
 
-Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–34 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
+Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–35 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
 
 ~~~shell
 python -m pip install numpy==2.5.5
-python SPEACE-WSNE-34/test_piano.py
-python SPEACE-WSNE-34/replica.py
+python SPEACE-WSNE-35/test_memoria.py
+python SPEACE-WSNE-35/replica.py
 ~~~
 
 Una nuova raccolta richiede anche PyTorch, CUDA e NVML. I pesi di terzi e il modulo CPM01 restano esterni. Consultare il [download di Theta](SPEACE-WSNE-01/download.ps1), le [versioni](SPEACE-WSNE-01/requirements.txt) e le istruzioni della singola fase.
@@ -62,8 +60,11 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 | [32](SPEACE-WSNE-32/README.md) | Le prove su copie aiutano a scegliere quando trasferire? | Danno medio di REVERSIBLE-META rispetto a TRANSFER-META, con riferimento locale | −44,16%, p = 0,078125. Energia +14,07% |
 | [33](SPEACE-WSNE-33/README.md) | Il recupero della politica migliora la prestazione al ritorno di A? | MSE ai cicli 28–37 in STR rispetto a RESET-META | −1,50%, p = 0,21875. Recuperi 10/10 in STR e 0/10 in IID |
 | [34](SPEACE-WSNE-34/README.md) | La verifica su copie aiuta ad anticipare il recupero? | MSE ai cicli 28–37 in STR rispetto a RESET-META | +0,15%, p = 1. Nessun recupero autorizzato |
+| [35](SPEACE-WSNE-35/README.md) | La memoria rapida migliora il riconoscimento? | Brier di EXACT rispetto a EARLY | −9,15%, p = 0,00390625. Consumo oltre il limite |
 
 ## Glossario
+
+- **Brier** è l’errore quadratico medio delle probabilità rispetto agli esiti binari.
 
 - **CAUSAL-RETURN-META** valuta il ritorno con tre segnali e recupera la politica solo se il vantaggio stimato su copie appaiate è positivo.
 
@@ -93,4 +94,4 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 
 ## English summary
 
-This repository tracks 34 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 34 evaluates early policy recall and paired validation in recurring and random environments across 100 GPU runs. GPU energy includes background activity. The results do not establish transfer to large models.
+This repository tracks 35 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 35 evaluates ParaTTT fast memory for regime recognition on 10,240 test sequences. GPU energy includes background activity. The results do not establish transfer to large models.
