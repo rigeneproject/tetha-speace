@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "HYBRID-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8816300284847803,
+          "expected_s": 0.29443267374999776,
+          "quality": 0.8917509846857209,
+          "estimated_j": 4.9962
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE38-HYBRID-META",
+      "mode": "adaptive"
+    },
+    "HYBRID-CONFIRM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8720968289849953,
+          "expected_s": 0.3112889462500334,
+          "quality": 0.8827295845784194,
+          "estimated_j": 5.447625
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE38-HYBRID-CONFIRM",
+      "mode": "adaptive"
+    },
+    "HYBRID-META-CONFIRM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8711026527969145,
+          "expected_s": 0.346425571249938,
+          "quality": 0.8829127561168791,
+          "estimated_j": 6.030387500000001
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE38-HYBRID-META-CONFIRM",
+      "mode": "adaptive"
+    },
+    "SPARSE-CONFIRM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8725932119218186,
+          "expected_s": 0.32984762750002117,
+          "quality": 0.8838396223347796,
+          "estimated_j": 5.6807125
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE38-SPARSE-CONFIRM",
+      "mode": "adaptive"
+    },
+    "ENERGY-AWARE-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8744036493415075,
+          "expected_s": 0.2861283400000502,
+          "quality": 0.8841774116990393,
+          "estimated_j": 4.9200625
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE38-ENERGY-AWARE-META",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "HYBRID-META"
+}
