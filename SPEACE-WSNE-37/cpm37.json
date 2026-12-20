@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "EARLY": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8802395441001876,
+          "expected_s": 0.0043820373437498,
+          "quality": 0.8803981031575935,
+          "estimated_j": 0.10219140625
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE37-EARLY",
+      "mode": "adaptive"
+    },
+    "PARATTT-PICARD-2": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8721464482481445,
+          "expected_s": 0.44750798375002887,
+          "quality": 0.8883640981955517,
+          "estimated_j": 11.0345
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE37-PARATTT-PICARD-2",
+      "mode": "adaptive"
+    },
+    "HYBRID-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8780412781213924,
+          "expected_s": 0.319217476249969,
+          "quality": 0.8896337527653702,
+          "estimated_j": 7.686212500000001
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE37-HYBRID-META",
+      "mode": "adaptive"
+    },
+    "HYBRID-CONFIRM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8692036183343878,
+          "expected_s": 0.353080031250056,
+          "quality": 0.8819353806464516,
+          "estimated_j": 8.63485
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE37-HYBRID-CONFIRM",
+      "mode": "adaptive"
+    },
+    "HYBRID-META-CONFIRM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.868967462111739,
+          "expected_s": 0.363730196250026,
+          "quality": 0.8821133704944607,
+          "estimated_j": 9.0115625
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE37-HYBRID-META-CONFIRM",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "EARLY"
+}
