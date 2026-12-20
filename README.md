@@ -1,21 +1,21 @@
 # SPEACE-WSNE · Neuroplasticità e apprendimento continuo
 
-Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. La fase 35 studia il riconoscimento dei regimi tramite ParaTTT su una RTX 3060 Laptop da 6 GiB.
+Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. Le fasi 35 e 36 studiano il riconoscimento dei regimi tramite ParaTTT su una RTX 3060 Laptop da 6 GiB.
 
-**[Fase 35 · Neuroplasticità temporale tramite ParaTTT, memoria parametrica rapida e riconoscimento adattivo dei regimi ambientali](SPEACE-WSNE-35/README.md)**
+**[Fase 36 · Metacognizione temporale ibrida, attivazione selettiva di ParaTTT e autoregolazione dello sforzo computazionale](SPEACE-WSNE-36/README.md)**
 
-PARATTT-EXACT riduce il Brier del 9,15% rispetto a EARLY e i falsi allarmi dal 46,93% al 14,77%. Rileva meno ritorni e richiede più energia. Il criterio congiunto fallisce. CPM01 preferisce EARLY.
+HYBRID-META ottiene il Brier migliore (0,10315). Rispetto a Picard sempre attivo risparmia il 12,40% di energia GPU e aumenta i falsi allarmi di 12,71 punti. Il criterio congiunto fallisce. CPM01 preferisce HYBRID-EVENT.
 
-[Manuale PDF](SPEACE-WSNE-35/Manuale-WSNE-35.pdf) · [Word](SPEACE-WSNE-35/Manuale-WSNE-35.docx) · [Formule e procedura](SPEACE-WSNE-35/metodo.md) · [Protocollo](https://github.com/rigeneproject/tetha-speace/commit/d1c92a6e256df0d15cab16a101cde7c9cb195677) · [Misure](SPEACE-WSNE-35/costi.csv)
+[Manuale PDF](SPEACE-WSNE-36/Manuale-WSNE-36.pdf) · [Word](SPEACE-WSNE-36/Manuale-WSNE-36.docx) · [Formule e procedura](SPEACE-WSNE-36/metodo.md) · [Protocollo](https://github.com/rigeneproject/tetha-speace/commit/9c8237dc4fb490f9b19592ddc537d71d2afa3f54) · [Misure](SPEACE-WSNE-36/costi.csv)
 
 ## Riprodurre i risultati
 
-Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–35 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
+Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–36 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
 
 ~~~shell
 python -m pip install numpy==2.5.5
-python SPEACE-WSNE-35/test_memoria.py
-python SPEACE-WSNE-35/replica.py
+python SPEACE-WSNE-36/test_memoria.py
+python SPEACE-WSNE-36/replica.py
 ~~~
 
 Una nuova raccolta richiede anche PyTorch, CUDA e NVML. I pesi di terzi e il modulo CPM01 restano esterni. Consultare il [download di Theta](SPEACE-WSNE-01/download.ps1), le [versioni](SPEACE-WSNE-01/requirements.txt) e le istruzioni della singola fase.
@@ -61,6 +61,7 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 | [33](SPEACE-WSNE-33/README.md) | Il recupero della politica migliora la prestazione al ritorno di A? | MSE ai cicli 28–37 in STR rispetto a RESET-META | −1,50%, p = 0,21875. Recuperi 10/10 in STR e 0/10 in IID |
 | [34](SPEACE-WSNE-34/README.md) | La verifica su copie aiuta ad anticipare il recupero? | MSE ai cicli 28–37 in STR rispetto a RESET-META | +0,15%, p = 1. Nessun recupero autorizzato |
 | [35](SPEACE-WSNE-35/README.md) | La memoria rapida migliora il riconoscimento? | Brier di EXACT rispetto a EARLY | −9,15%, p = 0,00390625. Consumo oltre il limite |
+| [36](SPEACE-WSNE-36/README.md) | Quando conviene attivare ParaTTT? | Energia e qualità di META rispetto a Picard | −12,40% di energia, +12,71 punti di falsi allarmi |
 
 ## Glossario
 
@@ -94,4 +95,4 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 
 ## English summary
 
-This repository tracks 35 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 35 evaluates ParaTTT fast memory for regime recognition on 10,240 test sequences. GPU energy includes background activity. The results do not establish transfer to large models.
+This repository tracks 36 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 36 evaluates selective ParaTTT activation on 10,240 test sequences. GPU energy includes background activity. The results do not establish transfer to large models.

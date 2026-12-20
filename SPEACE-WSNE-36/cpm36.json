@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "EARLY": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8810904918406316,
+          "expected_s": 0.004424310585937974,
+          "quality": 0.8812500225107153,
+          "estimated_j": 0.10075039062499999
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE36-EARLY",
+      "mode": "adaptive"
+    },
+    "PARATTT-PICARD-2": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8759993681949502,
+          "expected_s": 0.46722207874997823,
+          "quality": 0.8928059220729047,
+          "estimated_j": 10.834525
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE36-PARATTT-PICARD-2",
+      "mode": "adaptive"
+    },
+    "HYBRID-UNCERTAINTY": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8781607534585303,
+          "expected_s": 0.31896406499995467,
+          "quality": 0.8896710242379768,
+          "estimated_j": 7.4253375
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE36-HYBRID-UNCERTAINTY",
+      "mode": "adaptive"
+    },
+    "HYBRID-EVENT": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8822269513834494,
+          "expected_s": 0.30544355750002977,
+          "quality": 0.893276816232898,
+          "estimated_j": 7.03055
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE36-HYBRID-EVENT",
+      "mode": "adaptive"
+    },
+    "HYBRID-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8820045381273645,
+          "expected_s": 0.4101266612499558,
+          "quality": 0.8968526629653184,
+          "estimated_j": 9.4909
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE36-HYBRID-META",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "HYBRID-EVENT"
+}
