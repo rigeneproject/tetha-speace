@@ -1,0 +1,91 @@
+{
+  "digest": "f4b531cb4856ea28e54816b6a334fe87389547f8e509fd019c0417a5ac856238",
+  "advice": {
+    "META-CONFIRM": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8685218946001445,
+          "expected_s": 0.41825683124992186,
+          "quality": 0.882699247874746,
+          "estimated_j": 7.144941666666666
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE39-META-CONFIRM",
+      "mode": "adaptive"
+    },
+    "ENERGY-AWARE-META": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.7437470652838092,
+          "expected_s": 4.831596907916022,
+          "quality": 0.8840130181258882,
+          "estimated_j": 82.621175
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE39-ENERGY-AWARE-META",
+      "mode": "adaptive"
+    },
+    "ENERGY-CACHED": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8506748698308159,
+          "expected_s": 1.0034361745831424,
+          "quality": 0.8840631781562577,
+          "estimated_j": 17.403983333333333
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE39-ENERGY-CACHED",
+      "mode": "adaptive"
+    },
+    "ENERGY-INCREMENTAL": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.850853710222985,
+          "expected_s": 0.9992104562503907,
+          "quality": 0.884056890022858,
+          "estimated_j": 17.14906666666667
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE39-ENERGY-INCREMENTAL",
+      "mode": "adaptive"
+    },
+    "ENERGY-HOMEOSTATIC": {
+      "status": "PROPOSAL",
+      "candidate": "RTX-local",
+      "ranking": [
+        {
+          "id": "RTX-local",
+          "model": "FG",
+          "score": 0.8101571708890669,
+          "expected_s": 2.3376661716662666,
+          "quality": 0.8841063990856469,
+          "estimated_j": 40.06627916666666
+        }
+      ],
+      "excluded": {},
+      "role": "WSNE39-ENERGY-HOMEOSTATIC",
+      "mode": "adaptive"
+    }
+  },
+  "direct": "META-CONFIRM"
+}

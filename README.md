@@ -1,21 +1,21 @@
 # SPEACE-WSNE · Neuroplasticità e apprendimento continuo
 
-Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. Le fasi da 35 a 38 studiano il riconoscimento dei regimi tramite ParaTTT su una RTX 3060 Laptop da 6 GiB.
+Le prime tre fasi studiano Theta-200M e la rappresentazione dei pesi di piccole reti. Le successive verificano ipotesi su cinque funzioni matematiche sintetiche. Le fasi da 35 a 39 studiano il riconoscimento dei regimi tramite ParaTTT su una RTX 3060 Laptop da 6 GiB.
 
-**[Fase 38 · Economia della deliberazione, attivazione computazionale sparsa e regolazione adattiva del costo della verifica](SPEACE-WSNE-38/README.md)**
+**[Fase 39 · Memoria dei costi cognitivi, ammortamento della calibrazione e autoregolazione energetica persistente](SPEACE-WSNE-39/README.md)**
 
-ENERGY-AWARE-META riduce i lotti Picard da 60 a 53 e il consumo GPU del 18,41% rispetto a HYBRID-META-CONFIRM. Il risparmio resta sotto il 20% richiesto. I rilevamenti aumentano di 3,07 punti e i falsi allarmi di 1,58 punti. CPM01 preferisce HYBRID-META.
+ENERGY-HOMEOSTATIC usa 26 profili su 60 e risparmia il 51,51% di energia operativa rispetto alla ricalibrazione continua. Supera il criterio congiunto. CACHED e INCREMENTAL costano meno della metà di HOMEOSTATIC. CPM01 preferisce META-CONFIRM.
 
-[Manuale PDF](SPEACE-WSNE-38/Manuale-WSNE-38.pdf) · [Word](SPEACE-WSNE-38/Manuale-WSNE-38.docx) · [Formule e procedura](SPEACE-WSNE-38/metodo.md) · [Protocollo](https://github.com/rigeneproject/tetha-speace/commit/7faf5ea45d51d74a5256d35827e2d396631fd339) · [Misure](SPEACE-WSNE-38/costi.csv)
+[Manuale PDF](SPEACE-WSNE-39/Manuale-WSNE-39.pdf) · [Word](SPEACE-WSNE-39/Manuale-WSNE-39.docx) · [Formule e procedura](SPEACE-WSNE-39/metodo.md) · [Protocollo](https://github.com/rigeneproject/tetha-speace/commit/e9c04d1d72282eeba80bb58bc89085cbaa35984b) · [Misure](SPEACE-WSNE-39/costi.csv)
 
 ## Riprodurre i risultati
 
-Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–38 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
+Conservare le cartelle allo stesso livello. Per ricostruire le statistiche salvate delle fasi 20–39 servono Python 3.12 e NumPy 2.5.5. Esempio per la fase più recente da un ambiente isolato nella radice del progetto.
 
 ~~~shell
 python -m pip install numpy==2.5.5
-python SPEACE-WSNE-38/test_memoria.py
-python SPEACE-WSNE-38/replica.py
+python SPEACE-WSNE-39/test_memoria.py
+python SPEACE-WSNE-39/replica.py
 ~~~
 
 Una nuova raccolta richiede anche PyTorch, CUDA e NVML. I pesi di terzi e il modulo CPM01 restano esterni. Consultare il [download di Theta](SPEACE-WSNE-01/download.ps1), le [versioni](SPEACE-WSNE-01/requirements.txt) e le istruzioni della singola fase.
@@ -64,6 +64,7 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 | [36](SPEACE-WSNE-36/README.md) | Quando conviene attivare ParaTTT? | Energia e qualità di META rispetto a Picard | −12,40% di energia, +12,71 punti di falsi allarmi |
 | [37](SPEACE-WSNE-37/README.md) | Quando chiedere conferma? | Falsi allarmi di META-CONFIRM rispetto a META | −21,00 punti di falsi allarmi, +17,24% di energia |
 | [38](SPEACE-WSNE-38/README.md) | Quanto lavoro si può evitare? | Energia di ENERGY rispetto a META-CONFIRM | −18,41% di energia, 53 lotti contro 60 |
+| [39](SPEACE-WSNE-39/README.md) | Quando aggiornare il prezzo? | Energia operativa di HOMEOSTATIC rispetto ad AWARE | −51,51% di energia operativa e 26 profili su 60 |
 
 ## Glossario
 
@@ -97,4 +98,4 @@ Ogni riga sintetizza una domanda e la misura usata per valutarla. I rapporti dis
 
 ## English summary
 
-This repository tracks 38 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 38 evaluates sparse ParaTTT activation with locally calibrated energy costs. GPU energy includes background activity. The results do not establish transfer to large models.
+This repository tracks 39 experiments on continual learning. The first three include Theta-200M. Later experiments use small networks and synthetic tasks. Study 39 evaluates persistent energy cost estimates across six episodes with changing GPU workloads. GPU energy includes background activity. The results do not establish transfer to large models.

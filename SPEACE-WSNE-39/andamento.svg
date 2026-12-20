@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="826" viewBox="0 0 1000 826" role="img">
+<title>Prezzo memorizzato e costo cumulativo per episodio</title>
+<rect width="1000" height="826" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#123044">
+<text x="32" y="38" text-anchor="start" font-size="16" font-weight="700" fill="#206b6e">SPEACE-WSNE-39     /     Dieci traiettorie sulla RTX 3060 Laptop</text>
+<text x="32" y="82" text-anchor="start" font-size="26" font-weight="700" fill="#123044">Prezzo in memoria prima della valutazione</text>
+<text x="32" y="111" text-anchor="start" font-size="17" font-weight="400" fill="#123044">Joule per lotto logico di 128 sequenze. AWARE misura il prezzo corrente.</text>
+<text x="278" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 1</text>
+<text x="278" y="166" text-anchor="middle" font-size="15" font-weight="600" fill="#476072">128 righe</text>
+<text x="402" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 2</text>
+<text x="402" y="166" text-anchor="middle" font-size="15" font-weight="600" fill="#476072">128 righe</text>
+<text x="526" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 3</text>
+<text x="526" y="166" text-anchor="middle" font-size="15" font-weight="600" fill="#a24b16">64 righe</text>
+<text x="650" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 4</text>
+<text x="650" y="166" text-anchor="middle" font-size="15" font-weight="600" fill="#a24b16">64 righe</text>
+<text x="774" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 5</text>
+<text x="774" y="166" text-anchor="middle" font-size="15" font-weight="600" fill="#476072">128 righe</text>
+<text x="898" y="145" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 6</text>
+<text x="898" y="166" text-anchor="middle" font-size="15" font-weight="600" fill="#476072">128 righe</text>
+<text x="32" y="203" text-anchor="start" font-size="17" font-weight="700" fill="#123044">META-CONFIRM</text>
+<rect x="219" y="177" width="118" height="39" rx="4" fill="#f4f4f4"/>
+<text x="278" y="203" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">—</text>
+<rect x="343" y="177" width="118" height="39" rx="4" fill="#f4f4f4"/>
+<text x="402" y="203" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">—</text>
+<rect x="467" y="177" width="118" height="39" rx="4" fill="#f4f4f4"/>
+<text x="526" y="203" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">—</text>
+<rect x="591" y="177" width="118" height="39" rx="4" fill="#f4f4f4"/>
+<text x="650" y="203" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">—</text>
+<rect x="715" y="177" width="118" height="39" rx="4" fill="#f4f4f4"/>
+<text x="774" y="203" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">—</text>
+<rect x="839" y="177" width="118" height="39" rx="4" fill="#f4f4f4"/>
+<text x="898" y="203" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">—</text>
+<text x="32" y="246" text-anchor="start" font-size="17" font-weight="700" fill="#123044">AWARE</text>
+<rect x="219" y="220" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="278" y="246" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="343" y="220" width="118" height="39" rx="4" fill="#7cadad"/>
+<text x="402" y="246" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">0,88</text>
+<rect x="467" y="220" width="118" height="39" rx="4" fill="#0c6a6a"/>
+<text x="526" y="246" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">1,70</text>
+<rect x="591" y="220" width="118" height="39" rx="4" fill="#066767"/>
+<text x="650" y="246" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">1,74</text>
+<rect x="715" y="220" width="118" height="39" rx="4" fill="#77aaaa"/>
+<text x="774" y="246" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">0,92</text>
+<rect x="839" y="220" width="118" height="39" rx="4" fill="#78abab"/>
+<text x="898" y="246" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">0,91</text>
+<text x="32" y="289" text-anchor="start" font-size="17" font-weight="700" fill="#123044">CACHED</text>
+<rect x="219" y="263" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="278" y="289" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="343" y="263" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="402" y="289" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="467" y="263" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="526" y="289" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="591" y="263" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="650" y="289" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="715" y="263" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="774" y="289" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="839" y="263" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="898" y="289" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<text x="32" y="332" text-anchor="start" font-size="17" font-weight="700" fill="#123044">INCREMENTAL</text>
+<rect x="219" y="306" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="278" y="332" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="343" y="306" width="118" height="39" rx="4" fill="#6fa6a6"/>
+<text x="402" y="332" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">0,97</text>
+<rect x="467" y="306" width="118" height="39" rx="4" fill="#74a9a9"/>
+<text x="526" y="332" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">0,94</text>
+<rect x="591" y="306" width="118" height="39" rx="4" fill="#458c8c"/>
+<text x="650" y="332" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">1,28</text>
+<rect x="715" y="306" width="118" height="39" rx="4" fill="#267a7a"/>
+<text x="774" y="332" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">1,51</text>
+<rect x="839" y="306" width="118" height="39" rx="4" fill="#4d9191"/>
+<text x="898" y="332" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">1,22</text>
+<text x="32" y="375" text-anchor="start" font-size="17" font-weight="700" fill="#123044">HOMEOSTATIC</text>
+<rect x="219" y="349" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="278" y="375" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="343" y="349" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="402" y="375" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="467" y="349" width="118" height="39" rx="4" fill="#6aa3a3"/>
+<text x="526" y="375" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,01</text>
+<rect x="591" y="349" width="118" height="39" rx="4" fill="#167070"/>
+<text x="650" y="375" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">1,63</text>
+<rect x="715" y="349" width="118" height="39" rx="4" fill="#237878"/>
+<text x="774" y="375" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">1,53</text>
+<rect x="839" y="349" width="118" height="39" rx="4" fill="#69a2a2"/>
+<text x="898" y="375" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">1,02</text>
+<text x="32" y="450" text-anchor="start" font-size="26" font-weight="700" fill="#123044">Consumo operativo cumulativo</text>
+<text x="32" y="479" text-anchor="start" font-size="17" font-weight="400" fill="#123044">Joule dall’inizio della traiettoria, comprese le profilazioni richieste.</text>
+<text x="278" y="513" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 1</text>
+<text x="278" y="534" text-anchor="middle" font-size="15" font-weight="600" fill="#476072">128 righe</text>
+<text x="402" y="513" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 2</text>
+<text x="402" y="534" text-anchor="middle" font-size="15" font-weight="600" fill="#476072">128 righe</text>
+<text x="526" y="513" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 3</text>
+<text x="526" y="534" text-anchor="middle" font-size="15" font-weight="600" fill="#a24b16">64 righe</text>
+<text x="650" y="513" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 4</text>
+<text x="650" y="534" text-anchor="middle" font-size="15" font-weight="600" fill="#a24b16">64 righe</text>
+<text x="774" y="513" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 5</text>
+<text x="774" y="534" text-anchor="middle" font-size="15" font-weight="600" fill="#476072">128 righe</text>
+<text x="898" y="513" text-anchor="middle" font-size="17" font-weight="700" fill="#123044">Ep. 6</text>
+<text x="898" y="534" text-anchor="middle" font-size="15" font-weight="600" fill="#476072">128 righe</text>
+<text x="32" y="571" text-anchor="start" font-size="17" font-weight="700" fill="#123044">META-CONFIRM</text>
+<rect x="219" y="545" width="118" height="39" rx="4" fill="#f2f3f4"/>
+<text x="278" y="571" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">5,8</text>
+<rect x="343" y="545" width="118" height="39" rx="4" fill="#f0f1f2"/>
+<text x="402" y="571" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">11,7</text>
+<rect x="467" y="545" width="118" height="39" rx="4" fill="#ebedf0"/>
+<text x="526" y="571" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">21,9</text>
+<rect x="591" y="545" width="118" height="39" rx="4" fill="#e7eaed"/>
+<text x="650" y="571" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">32,3</text>
+<rect x="715" y="545" width="118" height="39" rx="4" fill="#e4e8ec"/>
+<text x="774" y="571" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">37,7</text>
+<rect x="839" y="545" width="118" height="39" rx="4" fill="#e2e6eb"/>
+<text x="898" y="571" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">42,9</text>
+<text x="32" y="614" text-anchor="start" font-size="17" font-weight="700" fill="#123044">AWARE</text>
+<rect x="219" y="588" width="118" height="39" rx="4" fill="#d6dde5"/>
+<text x="278" y="614" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">69,9</text>
+<rect x="343" y="588" width="118" height="39" rx="4" fill="#bbc8d6"/>
+<text x="402" y="614" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">131,7</text>
+<rect x="467" y="588" width="118" height="39" rx="4" fill="#889fba"/>
+<text x="526" y="614" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">248,4</text>
+<rect x="591" y="588" width="118" height="39" rx="4" fill="#53769e"/>
+<text x="650" y="614" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">367,8</text>
+<rect x="715" y="588" width="118" height="39" rx="4" fill="#37608f"/>
+<text x="774" y="614" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">432,4</text>
+<rect x="839" y="588" width="118" height="39" rx="4" fill="#1b4a80"/>
+<text x="898" y="614" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">495,7</text>
+<text x="32" y="657" text-anchor="start" font-size="17" font-weight="700" fill="#123044">CACHED</text>
+<rect x="219" y="631" width="118" height="39" rx="4" fill="#d6dde5"/>
+<text x="278" y="657" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">69,9</text>
+<rect x="343" y="631" width="118" height="39" rx="4" fill="#d4dbe3"/>
+<text x="402" y="657" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">75,0</text>
+<rect x="467" y="631" width="118" height="39" rx="4" fill="#d0d8e1"/>
+<text x="526" y="657" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">84,6</text>
+<rect x="591" y="631" width="118" height="39" rx="4" fill="#ccd5df"/>
+<text x="650" y="657" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">93,9</text>
+<rect x="715" y="631" width="118" height="39" rx="4" fill="#c9d3de"/>
+<text x="774" y="657" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">99,4</text>
+<rect x="839" y="631" width="118" height="39" rx="4" fill="#c7d1dc"/>
+<text x="898" y="657" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">104,4</text>
+<text x="32" y="700" text-anchor="start" font-size="17" font-weight="700" fill="#123044">INCREMENTAL</text>
+<rect x="219" y="674" width="118" height="39" rx="4" fill="#d6dde5"/>
+<text x="278" y="700" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">69,7</text>
+<rect x="343" y="674" width="118" height="39" rx="4" fill="#d4dbe3"/>
+<text x="402" y="700" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">74,7</text>
+<rect x="467" y="674" width="118" height="39" rx="4" fill="#d0d8e1"/>
+<text x="526" y="700" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">83,8</text>
+<rect x="591" y="674" width="118" height="39" rx="4" fill="#ccd5df"/>
+<text x="650" y="700" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">93,0</text>
+<rect x="715" y="674" width="118" height="39" rx="4" fill="#cad3de"/>
+<text x="774" y="700" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">97,8</text>
+<rect x="839" y="674" width="118" height="39" rx="4" fill="#c8d2dd"/>
+<text x="898" y="700" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">102,9</text>
+<text x="32" y="743" text-anchor="start" font-size="17" font-weight="700" fill="#123044">HOMEOSTATIC</text>
+<rect x="219" y="717" width="118" height="39" rx="4" fill="#d6dde4"/>
+<text x="278" y="743" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">69,9</text>
+<rect x="343" y="717" width="118" height="39" rx="4" fill="#d4dbe3"/>
+<text x="402" y="743" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">74,7</text>
+<rect x="467" y="717" width="118" height="39" rx="4" fill="#d0d8e1"/>
+<text x="526" y="743" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">84,2</text>
+<rect x="591" y="717" width="118" height="39" rx="4" fill="#a5b6ca"/>
+<text x="650" y="743" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">182,8</text>
+<rect x="715" y="717" width="118" height="39" rx="4" fill="#99adc4"/>
+<text x="774" y="743" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">208,4</text>
+<rect x="839" y="717" width="118" height="39" rx="4" fill="#8ba2bc"/>
+<text x="898" y="743" text-anchor="middle" font-size="19" font-weight="600" fill="#0a2335">240,4</text>
+<text x="32" y="800" text-anchor="start" font-size="16" font-weight="400" fill="#123044">Le celle più scure indicano valori maggiori in ciascun pannello. META-CONFIRM non usa un prezzo.</text>
+</g></svg>

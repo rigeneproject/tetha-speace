@@ -54,9 +54,10 @@ jobs:
       - run: python SPEACE-WSNE-36/test_memoria.py
       - run: python SPEACE-WSNE-37/test_memoria.py
       - run: python SPEACE-WSNE-38/test_memoria.py
-      - name: Ricostruzione delle fasi 20-38
+      - run: python SPEACE-WSNE-39/test_memoria.py
+      - name: Ricostruzione delle fasi 20-39
         shell: bash
         run: |
-          for n in 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38; do
+          for n in 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39; do
             python "SPEACE-WSNE-$n/replica.py" || exit 1
           done
